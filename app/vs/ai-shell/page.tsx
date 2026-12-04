@@ -77,7 +77,7 @@ export default function VsAiShell() {
           AI Shell (by Builder.io) is a command you run:{" "}
           <code>ai &quot;find large files&quot;</code>. It sends your query to an
           LLM, gets back a shell command, and lets you review it before running.
-          Lacy doesn&rsquo;t generate commands, it detects whether what you typed is
+          Lacy doesn&rsquo;t generate commands: it detects whether what you typed is
           a command or a question and sends it to the right place.
         </p>
       </section>

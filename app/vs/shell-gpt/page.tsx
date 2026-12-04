@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and ShellGPT?",
     answer:
-      "ShellGPT (sgpt) requires you to type `sgpt` before every query, it is an explicit command you invoke. Lacy Shell is a ZSH/Bash plugin that automatically detects whether your input is a shell command or natural language and routes it accordingly. No prefix or invocation needed.",
+      "ShellGPT (sgpt) requires you to type `sgpt` before every query: it is an explicit command you invoke. Lacy Shell is a ZSH/Bash plugin that automatically detects whether your input is a shell command or natural language and routes it accordingly. No prefix or invocation needed.",
   },
   {
     question: "Can I use Lacy Shell and ShellGPT together?",
@@ -162,7 +162,7 @@ export default function VsShellGpt() {
         <p>
           With ShellGPT, you decide in advance that you need AI and type{" "}
           <code>sgpt</code>. With Lacy, you just type what you mean. If it&rsquo;s a
-          command, it runs. If it&rsquo;s a question, it goes to AI. The routing is
+          command: it runs. If it&rsquo;s a question, it goes to AI. The routing is
           invisible.
         </p>
         <p>

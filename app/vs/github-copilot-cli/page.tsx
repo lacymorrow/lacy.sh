@@ -83,7 +83,7 @@ export default function VsGitHubCopilotCli() {
           GitHub Copilot CLI adds two commands to your shell:{" "}
           <code>gh copilot suggest</code> and <code>gh copilot explain</code>.
           You invoke them when you want AI help. Lacy works the other way
-          around, it watches what you type and decides whether it should run in
+          around: it watches what you type and decides whether it should run in
           your shell or go to an AI agent. You never invoke anything explicitly.
         </p>
       </section>

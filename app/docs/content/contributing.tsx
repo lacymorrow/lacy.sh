@@ -11,7 +11,7 @@ export default function Contributing() {
     <article className="doc-article reveal">
       <h1>Contributing</h1>
       <p className="doc-lead">
-        Contributions are welcome. Lacy is a bash/zsh plugin, no build step required for core changes.
+        Contributions are welcome. Lacy is a bash/zsh plugin: no build step required for core changes.
       </p>
 
       <section>

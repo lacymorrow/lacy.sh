@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and Warp?",
     answer:
-      "Lacy Shell is a ZSH/Bash plugin that adds AI routing to your existing terminal, it detects natural language and sends it to an AI agent automatically. Warp is a full terminal replacement app. You install Lacy into your current terminal; Warp requires switching to a new terminal emulator.",
+      "Lacy Shell is a ZSH/Bash plugin that adds AI routing to your existing terminal: it detects natural language and sends it to an AI agent automatically. Warp is a full terminal replacement app. You install Lacy into your current terminal; Warp requires switching to a new terminal emulator.",
   },
   {
     question: "Does Lacy work inside Warp?",
@@ -17,12 +17,12 @@ const faqs = [
   {
     question: "Does Lacy have Warp's blocks feature?",
     answer:
-      "No. Lacy is a pure input router, it detects whether your input is natural language or a shell command and routes accordingly. It does not change how terminal output is displayed or add a blocks-style interface. If you want Warp's visual command grouping, Warp is the right tool for that.",
+      "No. Lacy is a pure input router: it detects whether your input is natural language or a shell command and routes accordingly. It does not change how terminal output is displayed or add a blocks-style interface. If you want Warp's visual command grouping, Warp is the right tool for that.",
   },
   {
     question: "What terminal should I pair with Lacy?",
     answer:
-      "Any terminal running ZSH or Bash works. iTerm2, Ghostty, Alacritty, Kitty, and Terminal.app are all common choices on macOS. The emulator does not matter, Lacy operates at the shell level, not the terminal level.",
+      "Any terminal running ZSH or Bash works. iTerm2, Ghostty, Alacritty, Kitty, and Terminal.app are all common choices on macOS. The emulator does not matter: Lacy operates at the shell level, not the terminal level.",
   },
   {
     question: "Is Warp's AI better than what Lacy routes to?",

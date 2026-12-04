@@ -12,7 +12,7 @@ export default function SupportedAiTools() {
       <h1>Supported AI Tools</h1>
       <p className="doc-lead">
         Lacy works with any AI CLI that accepts a query argument. All tools handle their own
-        authentication, no API keys are needed from Lacy.
+        authentication: no API keys are needed from Lacy.
       </p>
 
       <section>

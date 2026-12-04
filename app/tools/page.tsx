@@ -228,7 +228,7 @@ export default function ToolsIndex() {
         </table>
         <p>
           <strong>Session continuity</strong> means your follow-up query has
-          context from the previous one, no repeating yourself.{" "}
+          context from the previous one: no repeating yourself.{" "}
           <strong>Preheating</strong> means Lacy can start a background server
           so the first query of a session responds instantly instead of waiting
           for a cold start.

@@ -69,7 +69,7 @@ export default function SmartRerouting() {
             <span className="dl-input">echo the quick brown fox</span>
             <span className="dl-tag shell">shell only</span>
           </div>
-          <div className="dl-out">Succeeds, no reroute needed</div>
+          <div className="dl-out">Succeeds: no reroute needed</div>
         </div>
       </section>
 

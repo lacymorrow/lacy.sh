@@ -102,7 +102,7 @@ export default function Introduction() {
         <p>
           Lacy works with any AI CLI that accepts a query argument. Supported out of the box:
           lash (recommended), claude, opencode, gemini, codex, hermes, and custom commands.
-          All tools handle their own authentication, no API keys needed from Lacy.
+          All tools handle their own authentication: no API keys needed from Lacy.
         </p>
         <p>
           See <a href="/docs/supported-ai-tools">Supported AI Tools</a> for the full list and configuration.

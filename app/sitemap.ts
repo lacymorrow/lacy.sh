@@ -11,7 +11,7 @@ const DATES: Record<string, string> = lastmod;
 
 // Only reached when a page has no recorded date, which means a route was added
 // without rerunning the generator. Such a page is new, so the build date is the
-// honest guess, a hardcoded old date would understate it by however long the
+// honest guess: a hardcoded old date would understate it by however long the
 // constant has been sitting here, which is the bug this file just fixed.
 const FALLBACK = new Date().toISOString().slice(0, 10);
 

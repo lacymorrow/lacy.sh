@@ -122,7 +122,7 @@ lacy_shell_classify_input()  ← lib/core/detection.sh
         <p>
           The <code>lacy</code> npm package (<code>packages/lacy/</code>) is only the interactive
           Node.js installer/setup UI, built with <code>@clack/prompts</code>. It is not loaded
-          in the shell path, it runs via <code>npx lacy@latest</code> when needed and falls back
+          in the shell path: it runs via <code>npx lacy@latest</code> when needed and falls back
           to bash automatically.
         </p>
       </section>

@@ -9,7 +9,7 @@ import { useEffect, useRef, useCallback } from "react";
  * central core. Volumetric look with bloom/glow rather than individual
  * thin filaments.
  *
- * Pure 2D canvas, no dependencies.
+ * Pure 2D canvas: no dependencies.
  */
 
 // ─── Tuning constants ───────────────────────────────────────────────

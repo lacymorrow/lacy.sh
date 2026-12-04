@@ -92,7 +92,7 @@ why did that fail?`}
           context state.
         </p>
         <p>
-          Recent commands use an explicit ring buffer, not shell history, this prevents
+          Recent commands use an explicit ring buffer, not shell history: this prevents
           agent queries themselves from leaking into the context.
         </p>
       </section>
