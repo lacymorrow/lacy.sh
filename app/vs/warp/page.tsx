@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and Warp?",
     answer:
-      "Lacy Shell is a ZSH/Bash plugin that adds AI routing to your existing terminal — it detects natural language and sends it to an AI agent automatically. Warp is a full terminal replacement app. You install Lacy into your current terminal; Warp requires switching to a new terminal emulator.",
+      "Lacy Shell is a ZSH/Bash plugin that adds AI routing to your existing terminal: it detects natural language and sends it to an AI agent automatically. Warp is a full terminal replacement app. You install Lacy into your current terminal; Warp requires switching to a new terminal emulator.",
   },
   {
     question: "Does Lacy work inside Warp?",
@@ -17,12 +17,12 @@ const faqs = [
   {
     question: "Does Lacy have Warp's blocks feature?",
     answer:
-      "No. Lacy is a pure input router — it detects whether your input is natural language or a shell command and routes accordingly. It does not change how terminal output is displayed or add a blocks-style interface. If you want Warp's visual command grouping, Warp is the right tool for that.",
+      "No. Lacy is a pure input router: it detects whether your input is natural language or a shell command and routes accordingly. It does not change how terminal output is displayed or add a blocks-style interface. If you want Warp's visual command grouping, Warp is the right tool for that.",
   },
   {
     question: "What terminal should I pair with Lacy?",
     answer:
-      "Any terminal running ZSH or Bash works. iTerm2, Ghostty, Alacritty, Kitty, and Terminal.app are all common choices on macOS. The emulator does not matter — Lacy operates at the shell level, not the terminal level.",
+      "Any terminal running ZSH or Bash works. iTerm2, Ghostty, Alacritty, Kitty, and Terminal.app are all common choices on macOS. The emulator does not matter: Lacy operates at the shell level, not the terminal level.",
   },
   {
     question: "Is Warp's AI better than what Lacy routes to?",
@@ -42,12 +42,12 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy Shell vs Warp — Plugin vs Terminal Replacement",
+  title: "Lacy Shell vs Warp: Plugin vs Terminal Replacement",
   description:
     "Compare Lacy Shell and Warp Terminal. Lacy is a ZSH/Bash plugin that adds AI routing to the terminal you already use. Warp replaces your terminal.",
   alternates: { canonical: "/vs/warp" },
   openGraph: {
-    title: "Lacy Shell vs Warp — Plugin vs Terminal Replacement",
+    title: "Lacy Shell vs Warp: Plugin vs Terminal Replacement",
     description:
       "Compare Lacy Shell and Warp Terminal. Plugin approach vs full terminal replacement.",
     url: "/vs/warp",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs Warp — Plugin vs Terminal Replacement",
+    title: "Lacy Shell vs Warp: Plugin vs Terminal Replacement",
     description:
       "Compare Lacy Shell and Warp Terminal. Plugin approach vs full terminal replacement.",
     images: ["/api/og?section=vs&title=Warp&subtitle=Plugin+vs+terminal+replacement"],
@@ -204,7 +204,7 @@ $ # find all processes using port 3000
 
 # Lacy: type naturally at any terminal
 $ find all processes using port 3000`}</pre>
-        <pre className="blog-pre">{`# Warp: mixed session — command then question
+        <pre className="blog-pre">{`# Warp: mixed session, command then question
 $ docker ps                                    ← runs normally
 $ # why is my container exiting immediately    ← requires # prefix
 
@@ -298,15 +298,15 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
           <li>
             <Link href="/blog/the-post-execution-reroute-pattern">
               The post-execution reroute pattern
-            </Link>{" "}
-            — what happens when a natural-language query accidentally runs as a
+            </Link>{": "}
+            what happens when a natural-language query accidentally runs as a
             shell command and fails.
           </li>
         </ul>

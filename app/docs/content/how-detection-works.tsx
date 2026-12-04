@@ -133,7 +133,7 @@ export default function HowDetectionWorks() {
           Both criteria must match for reroute: an error pattern from <code>LACY_SHELL_ERROR_PATTERNS</code>
           AND an NL signal (second word in <code>LACY_NL_MARKERS</code>, or 5+ words with a parse/syntax error).
         </p>
-        <p>Only active in Auto mode. The reroute is silent — no user-facing hint.</p>
+        <p>Only active in Auto mode. The reroute is silent: no user-facing hint.</p>
       </section>
 
       <section>
@@ -153,8 +153,8 @@ lacy_shell_classify_input "$input"
 # Returns: "shell" | "agent" | "neutral"`}
         </DocsCodeBlock>
         <p>
-          All consumers — the real-time indicator, execute routing, and first-word syntax
-          highlighting — call this single function. Never create parallel detection logic.
+          All consumers, the real-time indicator, execute routing, and first-word syntax
+          highlighting, call this single function. Never create parallel detection logic.
         </p>
       </section>
     </article>

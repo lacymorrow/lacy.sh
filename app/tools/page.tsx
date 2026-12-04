@@ -7,15 +7,15 @@ export const metadata: Metadata = {
     "Lacy Shell works with every major AI CLI. Integration guides for Claude Code, Gemini CLI, OpenCode, Codex CLI, lash, and custom tools, with setup steps.",
   alternates: { canonical: "/tools" },
   openGraph: {
-    title: "AI Shell Integrations — Claude, Gemini, OpenCode, and more",
+    title: "AI Shell Integrations: Claude, Gemini, OpenCode, and more",
     description:
       "Integration guides for Claude Code, Gemini CLI, OpenCode, Codex CLI, lash, and custom AI CLIs. Lacy routes natural language to any of them.",
     url: "/tools",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Shell Integrations — Claude, Gemini, OpenCode, and more",
+    title: "AI Shell Integrations: Claude, Gemini, OpenCode, and more",
     description:
       "Integration guides for Claude Code, Gemini CLI, OpenCode, Codex CLI, lash, and custom AI CLIs. Lacy routes natural language to any of them.",
     images: ["/og.jpg"],
@@ -65,7 +65,7 @@ export default function ToolsIndex() {
         AI shell <em>integrations</em>
       </h1>
       <p className="vs-subtitle">
-        Lacy doesn&rsquo;t replace your AI CLI — it routes to it. Configure
+        Lacy doesn&rsquo;t replace your AI CLI, it routes to it. Configure
         once, then type naturally in your shell. No prefix, no mode switching,
         no copy-pasting queries.
       </p>
@@ -117,7 +117,7 @@ export default function ToolsIndex() {
           non-interactive (print) mode. It uses <code>--resume</code> to
           maintain session state across queries, so your follow-up questions
           have context from the first. When you need Claude&rsquo;s full
-          interactive REPL — file editing, tool use, multi-turn work — launch{" "}
+          interactive REPL, file editing, tool use, multi-turn work, launch{" "}
           <code>claude</code> directly. Lacy covers the quick questions;
           Claude&rsquo;s interactive mode handles the deep work.
         </p>
@@ -143,7 +143,7 @@ export default function ToolsIndex() {
         <h3>Gemini CLI</h3>
         <p>
           Lacy routes to Gemini using <code>gemini --resume -p</code>.
-          Google&rsquo;s Gemini models have a long context window — useful when
+          Google&rsquo;s Gemini models have a long context window, useful when
           you&rsquo;re working with large codebases or asking questions that
           span many files. Gemini CLI is free to start with a Google account.
         </p>
@@ -156,7 +156,7 @@ export default function ToolsIndex() {
         <h3>lash (recommended)</h3>
         <p>
           lash is an OpenCode fork built by the same author as Lacy. It has
-          the tightest integration — preheating, session management, and
+          the tightest integration, preheating, session management, and
           context passing all tuned to work together. If you don&rsquo;t have
           a preference, lash is the right starting point.
         </p>
@@ -176,7 +176,7 @@ export default function ToolsIndex() {
         <h3>Hermes</h3>
         <p>
           For local and open-source models. Lacy routes queries to Hermes
-          using <code>hermes chat -q</code>. No cloud dependency — runs fully
+          using <code>hermes chat -q</code>. No cloud dependency, runs fully
           offline. Best for privacy-sensitive projects or air-gapped
           environments.
         </p>
@@ -218,17 +218,17 @@ export default function ToolsIndex() {
                     </span>
                   )}
                 </td>
-                <td>{t.sessionContinuity ? "✓" : "—"}</td>
-                <td>{t.preheating ? "✓" : "—"}</td>
-                <td>{t.openSource ? "✓" : "—"}</td>
-                <td>{t.localModels ? "✓" : "—"}</td>
+                <td>{t.sessionContinuity ? "✓" : "-"}</td>
+                <td>{t.preheating ? "✓" : "-"}</td>
+                <td>{t.openSource ? "✓" : "-"}</td>
+                <td>{t.localModels ? "✓" : "-"}</td>
               </tr>
             ))}
           </tbody>
         </table>
         <p>
           <strong>Session continuity</strong> means your follow-up query has
-          context from the previous one — no repeating yourself.{" "}
+          context from the previous one: no repeating yourself.{" "}
           <strong>Preheating</strong> means Lacy can start a background server
           so the first query of a session responds instantly instead of waiting
           for a cold start.
@@ -239,7 +239,7 @@ export default function ToolsIndex() {
         <h2>Choosing a tool</h2>
         <ul>
           <li>
-            <strong>New to Lacy?</strong> Start with lash — same author, best
+            <strong>New to Lacy?</strong> Start with lash, same author, best
             integration, auto-installed if nothing else is detected.
           </li>
           <li>
@@ -252,7 +252,7 @@ export default function ToolsIndex() {
             generous free tier and a long context window.
           </li>
           <li>
-            <strong>Want open source end-to-end?</strong> lash or OpenCode —
+            <strong>Want open source end-to-end?</strong> lash or OpenCode:
             both open source, both support preheating.
           </li>
           <li>
@@ -276,22 +276,22 @@ export default function ToolsIndex() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input goes to the shell or the AI
+            </Link>{": "}
+            how Lacy decides whether your input goes to the shell or the AI
             tool.
           </li>
           <li>
             <Link href="/blog/the-post-execution-reroute-pattern">
               The post-execution reroute pattern
-            </Link>{" "}
-            — what happens when a natural-language query accidentally runs as a
+            </Link>{": "}
+            what happens when a natural-language query accidentally runs as a
             shell command and fails.
           </li>
           <li>
             <Link href="/blog/shell-reserved-words-are-trickier-than-they-look">
               Shell reserved words are trickier than they look
-            </Link>{" "}
-            — the edge cases in input classification that affect how routing
+            </Link>{": "}
+            the edge cases in input classification that affect how routing
             works near shell keywords.
           </li>
         </ul>

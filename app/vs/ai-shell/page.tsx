@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and AI Shell?",
     answer:
-      "AI Shell (by Builder.io) generates shell commands from natural language — you run `ai \"query\"`, review the generated command, and confirm to execute it. Lacy Shell is a plugin that automatically detects whether your terminal input is a command or a question and routes it, without a separate invocation or confirmation step.",
+      "AI Shell (by Builder.io) generates shell commands from natural language, you run `ai \"query\"`, review the generated command, and confirm to execute it. Lacy Shell is a plugin that automatically detects whether your terminal input is a command or a question and routes it, without a separate invocation or confirmation step.",
   },
   {
     question: "Can I use Lacy Shell and AI Shell together?",
@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "Does Lacy Shell generate shell commands?",
     answer:
-      "No. Lacy Shell routes your input to an AI agent of your choice. The agent handles the response — which may include commands, explanations, or both. Lacy itself is a router, not a command generator.",
+      "No. Lacy Shell routes your input to an AI agent of your choice. The agent handles the response, which may include commands, explanations, or both. Lacy itself is a router, not a command generator.",
   },
   {
     question: "Does Lacy Shell work with local AI models?",
@@ -32,7 +32,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy vs AI Shell — Auto-Route vs Command Generator",
+  title: "Lacy vs AI Shell: Auto-Route vs Command Generator",
   description:
     "Compare Lacy Shell and AI Shell. Lacy auto-detects natural language inline. AI Shell generates shell commands from a separate prompt.",
   alternates: { canonical: "/vs/ai-shell" },
@@ -41,11 +41,11 @@ export const metadata: Metadata = {
     description:
       "Compare Lacy Shell and AI Shell. Inline auto-routing vs separate AI prompt.",
     url: "/vs/ai-shell",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs AI Shell — Auto-Route vs Command Generator",
+    title: "Lacy Shell vs AI Shell: Auto-Route vs Command Generator",
     description:
       "Compare Lacy Shell and AI Shell. Inline auto-routing vs separate AI prompt.",
     images: ["/og.jpg"],
@@ -77,7 +77,7 @@ export default function VsAiShell() {
           AI Shell (by Builder.io) is a command you run:{" "}
           <code>ai &quot;find large files&quot;</code>. It sends your query to an
           LLM, gets back a shell command, and lets you review it before running.
-          Lacy doesn&rsquo;t generate commands — it detects whether what you typed is
+          Lacy doesn&rsquo;t generate commands: it detects whether what you typed is
           a command or a question and sends it to the right place.
         </p>
       </section>
@@ -94,7 +94,7 @@ export default function VsAiShell() {
           <tbody>
             <tr>
               <td>Invocation</td>
-              <td>Just type — automatic detection</td>
+              <td>Just type, automatic detection</td>
               <td>
                 <code>ai &quot;query&quot;</code>
               </td>
@@ -116,12 +116,12 @@ export default function VsAiShell() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes — green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
               <td>Smart reroute</td>
-              <td>Yes — failed NL commands auto-reroute</td>
+              <td>Yes, failed NL commands auto-reroute</td>
               <td>No</td>
             </tr>
             <tr>
@@ -131,7 +131,7 @@ export default function VsAiShell() {
             </tr>
             <tr>
               <td>Shell integration</td>
-              <td>Deep — hooks into shell execution pipeline</td>
+              <td>Deep, hooks into shell execution pipeline</td>
               <td>Standalone binary</td>
             </tr>
             <tr>
@@ -200,8 +200,8 @@ export default function VsAiShell() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
         </ul>
