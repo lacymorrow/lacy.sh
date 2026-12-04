@@ -69,11 +69,9 @@ mode auto     # reset to auto
 # Or press Ctrl+Space to cycle modes`}
         </DocsCodeBlock>
 
-        <h3>Reroute triggering unexpectedly</h3>
+        <h3>Reroute suggestion appearing unexpectedly</h3>
         <p>
-          Post-execution reroute only fires in Auto mode when both error pattern and NL signal match.
-          Check if you&apos;re in Auto mode (<code>mode</code>) and whether your command output matches
-          a known error pattern.
+          The <code>@ command</code> suggestion only appears in Auto mode, after a command that contains a natural-language word fails with exit code 1 to 127. Nothing is sent unless you accept it and press Enter. Check your mode with <code>mode</code>, or switch to <code>mode shell</code> to turn suggestions off.
         </p>
 
         <h3>zsh-autosuggestions conflicts</h3>

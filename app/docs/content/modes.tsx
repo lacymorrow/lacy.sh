@@ -89,7 +89,7 @@ mode agent     # agent only`}
         <h2>Visual indicators</h2>
         <h3>ZSH</h3>
         <ul className="doc-list">
-          <li><strong>Left indicator</strong> — colored bar left of your prompt. Green = shell, magenta = agent, gray = neutral.</li>
+          <li><strong>Left indicator</strong>, a mark before your input. Green <code>$</code> = shell, magenta <code>?</code> = agent, gray <code>▌</code> = neutral.</li>
           <li><strong>Right prompt (RPS1)</strong> — mode badge: <code>SHELL</code> (green) / <code>AGENT</code> (magenta) / <code>AUTO</code> (blue)</li>
           <li><strong>First-word highlighting</strong> — the first word of your input is highlighted green (shell) or magenta (agent) as you type</li>
         </ul>

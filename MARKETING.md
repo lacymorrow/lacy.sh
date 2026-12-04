@@ -47,7 +47,7 @@ Not competing with Claude Code, OpenCode, Codex CLI, or Gemini CLI — Lacy make
 
 ### Proof points
 - Real-time indicator shows routing before you hit enter (green = shell, magenta = AI)
-- Smart rerouting: if shell fails, automatically retry with AI
+- Smart rerouting: if the shell fails, Lacy suggests `@ <command>` and you accept it
 - Open source, FSL-1.1-MIT
 - Install in 30 seconds (curl, npx, or homebrew)
 
@@ -594,9 +594,9 @@ Demo: [GIF or link to lacy.sh]
 The detection works by analyzing the input in real-time:
 - Starts with a valid command? → Shell (green indicator)
 - Looks like natural language? → AI agent (magenta indicator)
-- Ambiguous? → Shell tries first, and if it fails with a non-signal exit code, automatically reroutes to AI
+- Ambiguous? → Shell tries first, and if it fails with a non-signal exit code, suggests sending it to the AI as `@ <command>`
 
-The "reroute on failure" behavior is the interesting part. If you type something like "delete the temp files" and there's no `delete` command, the shell fails, and Lacy automatically sends it to your AI agent to interpret and execute.
+The "reroute on failure" behavior is the interesting part. If you type something like "delete the temp files" and there's no `delete` command, the shell fails, and Lacy suggests sending it to your AI agent; you accept it and execute.
 
 It works with any AI CLI tool — Claude Code, OpenCode, Codex CLI, Gemini CLI, or anything that accepts stdin. You configure which tool to use, and Lacy handles the routing.
 
@@ -740,7 +740,7 @@ So I built Lacy Shell. It analyzes what you're typing and routes it automaticall
 
 The routing happens in real-time as you type, so you see where it's going before you hit enter.
 
-The interesting part is "smart rerouting" — if you type something like `delete the temp files` and there's no `delete` command, the shell fails, and Lacy automatically reroutes to your AI agent.
+The interesting part is "smart rerouting", if you type something like `delete the temp files` and there's no `delete` command, the shell fails, and Lacy suggests sending it to your AI agent as `@ <command>`.
 
 Works with any AI CLI tool (Claude, Codex, Gemini, OpenCode, etc).
 
@@ -914,7 +914,7 @@ Some inputs are genuinely ambiguous. "delete the temp files" doesn't start with 
 
 But what about "kill the background process"? `kill` IS a valid command. It routes to shell. Shell tries to run `kill the background process`. That fails (no process called "the").
 
-What if we detected that failure and automatically rerouted to AI?
+What if we detected that failure and offered to send it to AI?
 
 ```zsh
 lacy_shell_precmd() {
@@ -1018,7 +1018,7 @@ As you type, Lacy analyzes your input in real-time and shows you where it's goin
 
 **Smart rerouting**
 
-Type "kill the background process" — `kill` is a valid command, so it tries the shell first. If the shell fails, Lacy automatically reroutes to your AI agent to interpret and execute.
+Type "kill the background process", `kill` is a valid command, so it tries the shell first. If the shell fails, Lacy suggests `@ kill the background process` as ghost text; you accept it to send it to your agent.
 
 Shell-first, AI-fallback. Best of both worlds.
 
@@ -1053,7 +1053,7 @@ What if I could just type naturally and let my shell figure out what I meant?
 
 That's Lacy. Type `ls -la` and it runs. Type `why is this test failing` and it asks your AI. The indicator shows you the routing in real-time, so there's no surprise.
 
-The interesting technical bit is "smart rerouting" — if you type something like `delete the temp files` and the shell fails (no `delete` command), Lacy automatically sends it to your AI agent to interpret.
+The interesting technical bit is "smart rerouting", if you type something like `delete the temp files` and the shell fails (no `delete` command), Lacy suggests sending it to your AI agent; you accept it.
 
 It's pure ZSH, no external dependencies for the detection logic, and works with any AI CLI tool you're already using.
 
@@ -1066,7 +1066,7 @@ Would love your feedback — especially on edge cases where the detection gets i
 ```
 ✅ Real-time routing indicator (green = shell, magenta = AI)
 ✅ Works with Claude, Codex, Gemini, OpenCode, any AI CLI
-✅ Smart rerouting — shell fails, AI takes over
+✅ Smart rerouting, shell fails, Lacy suggests the AI
 ✅ No mode switching, no prefixes
 ✅ Pure ZSH, no dependencies
 ✅ Install in 30 seconds

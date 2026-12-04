@@ -107,33 +107,17 @@ export default function HowDetectionWorks() {
       </section>
 
       <section>
-        <h2>Post-execution reroute (Rule 6)</h2>
+        <h2>Reroute suggestion</h2>
         <p>
-          When a valid command receives natural-language-style arguments and fails (exit code 1–127),
-          Lacy analyzes the error output. If it matches a known error pattern AND the input has
-          NL markers, the command silently rerouts to the agent.
+          When a valid command has natural-language words in its arguments and fails (exit code
+          1–127), Lacy suggests sending it to the agent. The command runs in the shell first.
         </p>
-        <div className="dl-demo">
-          <div className="dl">
-            <span className="dl-bar r" />
-            <span className="dl-prompt">$</span>
-            <span className="dl-input">kill the process on localhost:3000</span>
-            <span className="dl-tag reroute">reroute</span>
-          </div>
-          <div className="dl-out reroute">No such signal: the → caught, rerouting to AI...</div>
-          <div className="dl">
-            <span className="dl-bar r" />
-            <span className="dl-prompt">$</span>
-            <span className="dl-input">make sure the tests pass</span>
-            <span className="dl-tag reroute">reroute</span>
-          </div>
-          <div className="dl-out reroute">No rule to make target &apos;sure&apos; → caught, rerouting to AI...</div>
-        </div>
         <p>
-          Both criteria must match for reroute: an error pattern from <code>LACY_SHELL_ERROR_PATTERNS</code>
-          AND an NL signal (second word in <code>LACY_NL_MARKERS</code>, or 5+ words with a parse/syntax error).
+          In zsh the suggestion shows as ghost text on the next prompt:{" "}
+          <code>@ make sure the tests pass</code>. Right arrow or Tab accepts it, and Enter sends it
+          to the agent. Bash prints a hint line instead. fish has no suggestion.
         </p>
-        <p>Only active in Auto mode. The reroute is silent — no user-facing hint.</p>
+        <p>Only active in Auto mode. Nothing is sent to the agent automatically.</p>
       </section>
 
       <section>

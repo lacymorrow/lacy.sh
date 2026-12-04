@@ -7,17 +7,17 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and GitHub Copilot CLI?",
     answer:
-      "GitHub Copilot CLI adds explicit commands (`gh copilot suggest`, `gh copilot explain`) that you invoke when you want AI help. Lacy Shell is a plugin that passively watches what you type and automatically routes natural language to an AI agent — no invocation needed.",
+      "GitHub Copilot CLI is a separate terminal agent you open with `copilot` and talk to in its own session. Lacy Shell is a plugin that classifies each line you type and sends natural language to an AI agent from your normal prompt, no separate session.",
   },
   {
     question: "Can I use Lacy Shell and GitHub Copilot CLI together?",
     answer:
-      "Yes. Copilot CLI is a standalone command and does not conflict with Lacy. You can use Lacy for automatic routing and still call `gh copilot suggest` when you want explicit command suggestions with a confirmation step.",
+      "Yes. Copilot CLI is a standalone command and does not conflict with Lacy. You can use Lacy at your normal prompt and still open `copilot` when you want a full agent session.",
   },
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed — no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
+      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed, no subscription required. GitHub Copilot CLI needs a GitHub Copilot plan.",
   },
   {
     question: "Does Lacy Shell require a GitHub account?",
@@ -80,9 +80,9 @@ export default function VsGitHubCopilotCli() {
       <section>
         <h2>The core difference</h2>
         <p>
-          GitHub Copilot CLI adds two commands to your shell:{" "}
-          <code>gh copilot suggest</code> and <code>gh copilot explain</code>.
-          You invoke them when you want AI help. Lacy works the other way
+          GitHub Copilot CLI is its own terminal agent. You start it with{" "}
+          <code>copilot</code> and work inside its session.
+          You open it when you want AI help. Lacy works the other way
           around — it watches what you type and decides whether it should run in
           your shell or go to an AI agent. You never invoke anything explicitly.
         </p>
@@ -102,7 +102,7 @@ export default function VsGitHubCopilotCli() {
               <td>Invocation</td>
               <td>Just type — automatic detection</td>
               <td>
-                <code>gh copilot suggest &quot;...&quot;</code>
+                <code>copilot</code> (interactive session)
               </td>
             </tr>
             <tr>
@@ -122,7 +122,7 @@ export default function VsGitHubCopilotCli() {
             </tr>
             <tr>
               <td>Smart reroute</td>
-              <td>Yes — failed NL commands auto-reroute to AI</td>
+              <td>Suggests <code>@ command</code> after a failed NL command (you accept it)</td>
               <td>No</td>
             </tr>
             <tr>
@@ -148,7 +148,7 @@ export default function VsGitHubCopilotCli() {
           </tbody>
         </table>
         <p className="vs-asof">
-          GitHub Copilot CLI pricing, subscription requirements, and features verified October 2026.
+          GitHub Copilot CLI pricing, subscription requirements, and features verified December 2026.
         </p>
       </section>
 
@@ -185,13 +185,12 @@ export default function VsGitHubCopilotCli() {
         <h2>When to use Copilot CLI</h2>
         <ul>
           <li>
-            You want AI to generate a specific command and confirm before running
+            You want a GitHub-integrated agent session with confirmation before it acts
           </li>
           <li>You already pay for GitHub Copilot</li>
           <li>You prefer explicit control over when AI is invoked</li>
           <li>
-            You want <code>gh copilot explain</code> for understanding existing
-            commands
+            You want a full agent session with GitHub integration
           </li>
         </ul>
       </section>
@@ -200,9 +199,8 @@ export default function VsGitHubCopilotCli() {
         <h2>Can you use both?</h2>
         <p>
           Yes. Copilot CLI is a standalone command — it doesn&rsquo;t conflict with
-          Lacy. You can use Lacy for automatic routing and still call{" "}
-          <code>gh copilot suggest</code> when you specifically want a command
-          suggestion with a confirmation step.
+          Lacy. You can use Lacy at your normal prompt and still open{" "}
+          <code>copilot</code> when you want a full agent session.
         </p>
       </section>
 
