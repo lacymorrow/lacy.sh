@@ -91,7 +91,7 @@ export default function VsShellGpt() {
         <p>
           ShellGPT (sgpt) requires you to type <code>sgpt</code> before every
           query. Lacy detects whether your input is a command or natural language
-          and routes automatically &mdash; no prefix needed.
+          and routes automatically, no prefix needed.
         </p>
       </section>
 
@@ -107,7 +107,7 @@ export default function VsShellGpt() {
           <tbody>
             <tr>
               <td>Invocation</td>
-              <td>Just type &mdash; automatic detection</td>
+              <td>Just type, automatic detection</td>
               <td><code>sgpt &quot;query&quot;</code></td>
             </tr>
             <tr>
@@ -122,17 +122,17 @@ export default function VsShellGpt() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes &mdash; green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
               <td>Shell integration</td>
-              <td>Deep &mdash; plugin hooks into shell execution</td>
+              <td>Deep, plugin hooks into shell execution</td>
               <td>Standalone command</td>
             </tr>
             <tr>
               <td>Smart reroute</td>
-              <td>Yes &mdash; failed NL commands auto-reroute</td>
+              <td>Yes, failed NL commands auto-reroute</td>
               <td>No</td>
             </tr>
             <tr>
@@ -167,7 +167,7 @@ export default function VsShellGpt() {
         </p>
         <p>
           This matters most when you&rsquo;re in flow. You don&rsquo;t want to stop and think
-          &ldquo;is this a command or a question?&rdquo; &mdash; you just want to type and have
+          &ldquo;is this a command or a question?&rdquo;, you just want to type and have
           the right thing happen.
         </p>
       </section>
@@ -194,8 +194,7 @@ $ sgpt --shell "archive all .log files older than 7 days"
 $ archive all .log files older than 7 days`}</pre>
         <p>
           With ShellGPT, every AI interaction requires a deliberate{" "}
-          <code>sgpt</code> invocation. With Lacy, the routing happens automatically
-          &mdash; you never consciously switch modes.
+          <code>sgpt</code> invocation. With Lacy, the routing happens automatically, you never consciously switch modes.
         </p>
       </section>
 
@@ -217,8 +216,8 @@ $ archive all .log files older than 7 days`}</pre>
           <strong>Quick one-liners.</strong> You need a command to count unique IP
           addresses in an access log. With ShellGPT you run{" "}
           <code>sgpt --shell &quot;count unique IPs in access.log&quot;</code>. With Lacy
-          you type it naturally and your connected agent &mdash; Claude Code, Gemini CLI,
-          or whatever you have installed &mdash; generates the one-liner.
+          you type it naturally and your connected agent (Claude Code, Gemini CLI,
+          or whatever you have installed) generates the one-liner.
         </p>
         <p>
           <strong>Mixed command sessions.</strong> You run <code>docker ps</code>,
@@ -242,7 +241,7 @@ $ archive all .log files older than 7 days`}</pre>
         </p>
         <p>
           Installation is a single curl command plus one line added to your shell
-          config &mdash; around 30 seconds total. ShellGPT and Lacy coexist without
+          config, around 30 seconds total. ShellGPT and Lacy coexist without
           conflict: <code>sgpt</code> continues to work normally, and Lacy recognizes
           it as a valid shell command rather than intercepting it.
         </p>
@@ -294,7 +293,7 @@ $ archive all .log files older than 7 days`}</pre>
         <p>
           ShellGPT is a capable tool that does exactly what it says: a command you run
           when you want to query AI from the terminal. The explicit{" "}
-          <code>sgpt</code> prefix is also its main constraint &mdash; you make a
+          <code>sgpt</code> prefix is also its main constraint: you make a
           conscious decision every time you want AI involved.
         </p>
         <p>
