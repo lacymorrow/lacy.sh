@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and MIT licensed. AI Shell requires an OpenAI API key or a local Ollama installation.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. AI Shell requires an OpenAI API key or a local Ollama installation.",
   },
   {
     question: "Does Lacy Shell generate shell commands?",

@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and MIT licensed. There is no subscription, no account required, and no paid tier.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. There is no subscription, no account required, and no paid tier.",
   },
   {
     question: "Does Lacy Shell require an account?",
@@ -134,12 +134,12 @@ export default function VsWarp() {
             </tr>
             <tr>
               <td>Price</td>
-              <td>Free, MIT licensed</td>
+              <td>Free, FSL-1.1-MIT</td>
               <td>Free tier + paid plans</td>
             </tr>
             <tr>
               <td>Open source</td>
-              <td>Yes</td>
+              <td>Yes (FSL-1.1-MIT)</td>
               <td>Partially (warpd)</td>
             </tr>
             <tr>

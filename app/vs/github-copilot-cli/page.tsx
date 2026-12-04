@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free, open source, and MIT licensed — no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
+      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed — no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
   },
   {
     question: "Does Lacy Shell require a GitHub account?",
@@ -137,7 +137,7 @@ export default function VsGitHubCopilotCli() {
             </tr>
             <tr>
               <td>Open source</td>
-              <td>Yes (MIT)</td>
+              <td>Yes (FSL-1.1-MIT)</td>
               <td>No</td>
             </tr>
             <tr>
