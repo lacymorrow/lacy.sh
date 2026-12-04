@@ -159,7 +159,7 @@ lacy completions bash    # print the bash completion script`}
         </DocsCodeBlock>
         <p>To keep completions, write the script somewhere your shell loads it:</p>
         <DocsCodeBlock lang="bash">
-          {`# zsh — a directory you own, added to fpath before compinit
+          {`# zsh, a directory you own, added to fpath before compinit
 mkdir -p ~/.zsh/completions
 lacy completions zsh > ~/.zsh/completions/_lacy
 # then in ~/.zshrc, above compinit:

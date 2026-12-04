@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and ShellGPT?",
     answer:
-      "ShellGPT (sgpt) requires you to type `sgpt` before every query — it is an explicit command you invoke. Lacy Shell is a ZSH/Bash plugin that automatically detects whether your input is a shell command or natural language and routes it accordingly. No prefix or invocation needed.",
+      "ShellGPT (sgpt) requires you to type `sgpt` before every query, it is an explicit command you invoke. Lacy Shell is a ZSH/Bash plugin that automatically detects whether your input is a shell command or natural language and routes it accordingly. No prefix or invocation needed.",
   },
   {
     question: "Can I use Lacy Shell and ShellGPT together?",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and ShellGPT (sgpt). Lacy auto-detects natural language. ShellGPT requires an explicit sgpt command. See the differences.",
   alternates: { canonical: "/vs/shell-gpt" },
   openGraph: {
-    title: "Lacy Shell vs ShellGPT — Transparent Routing vs Explicit Commands",
+    title: "Lacy Shell vs ShellGPT: Transparent Routing vs Explicit Commands",
     description:
       "Compare Lacy Shell and ShellGPT. Automatic NL detection vs explicit command prefix.",
     url: "/vs/shell-gpt",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs ShellGPT — Transparent Routing vs Explicit Commands",
+    title: "Lacy Shell vs ShellGPT: Transparent Routing vs Explicit Commands",
     description:
       "Compare Lacy Shell and ShellGPT. Automatic NL detection vs explicit command prefix.",
     images: ["/api/og?section=vs&title=ShellGPT&subtitle=Transparent+routing+vs+explicit+commands"],
@@ -190,7 +190,7 @@ $ what does EACCES mean in Node.js`}</pre>
         <pre className="blog-pre">{`# ShellGPT: generate a command with the --shell flag
 $ sgpt --shell "archive all .log files older than 7 days"
 
-# Lacy: type naturally — Lacy detects and routes
+# Lacy: type naturally, Lacy detects and routes
 $ archive all .log files older than 7 days`}</pre>
         <p>
           With ShellGPT, every AI interaction requires a deliberate{" "}
@@ -275,15 +275,15 @@ $ archive all .log files older than 7 days`}</pre>
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
           <li>
             <Link href="/blog/the-post-execution-reroute-pattern">
               The post-execution reroute pattern
-            </Link>{" "}
-            — what happens when a natural-language query accidentally runs as a
+            </Link>{": "}
+            what happens when a natural-language query accidentally runs as a
             shell command and fails.
           </li>
         </ul>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     description:
       "How Lacy Shell compares to Warp, ShellGPT, GitHub Copilot CLI, Aider, Cursor, AI Shell, and Amazon Q.",
     url: "/vs",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -68,7 +68,7 @@ export default function VsIndex() {
         Lacy Shell vs <em>alternatives</em>
       </h1>
       <p className="vs-subtitle">
-        Lacy is a shell plugin — not a terminal replacement, not a standalone
+        Lacy is a shell plugin, not a terminal replacement, not a standalone
         AI tool. It adds automatic natural language routing to the shell you
         already use.
       </p>
@@ -76,7 +76,7 @@ export default function VsIndex() {
       <section>
         <h2>How Lacy is different</h2>
         <p>
-          Most AI terminal tools require you to invoke them explicitly — a
+          Most AI terminal tools require you to invoke them explicitly, a
           prefix, a hotkey, a separate command. Lacy runs inside your existing
           shell and detects intent as you type. Commands execute. Questions go
           to your AI agent. The colored bar next to your prompt tells you which

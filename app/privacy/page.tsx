@@ -2,16 +2,16 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — Lacy Shell",
+  title: "Privacy Policy | Lacy Shell",
   description:
     "Privacy policy for Lacy Shell. Classification runs locally. A few anonymous install events, opt out with DO_NOT_TRACK=1. Your commands and queries are never collected.",
   alternates: { canonical: "/privacy" },
   openGraph: {
-    title: "Privacy Policy — Lacy Shell",
+    title: "Privacy Policy | Lacy Shell",
     description:
       "Classification runs locally. A few anonymous install events, opt out with DO_NOT_TRACK=1. Your commands and queries are never collected.",
     url: "/privacy",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
 };
 

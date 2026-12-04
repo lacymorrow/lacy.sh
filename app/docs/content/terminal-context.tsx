@@ -11,7 +11,7 @@ export default function TerminalContext() {
     <article className="doc-article reveal">
       <h1>Terminal Context</h1>
       <p className="doc-lead">
-        When you send a query to your AI tool, Lacy prepends relevant terminal context —
+        When you send a query to your AI tool, Lacy prepends relevant terminal context:
         current directory, git branch, recent commands, last exit code, and terminal output.
         Only what changed since the last query is included.
       </p>
@@ -67,10 +67,10 @@ why did that fail?`}
           Supported integrations:
         </p>
         <ul className="doc-list">
-          <li><strong>tmux</strong> — <code>tmux capture-pane</code> (checked first inside multiplexers)</li>
-          <li><strong>screen</strong> — <code>screen -X hardcopy</code></li>
-          <li><strong>iTerm2</strong> — AppleScript <code>get content</code></li>
-          <li><strong>Terminal.app</strong> — AppleScript <code>get contents</code></li>
+          <li><strong>tmux</strong>: <code>tmux capture-pane</code> (checked first inside multiplexers)</li>
+          <li><strong>screen</strong>: <code>screen -X hardcopy</code></li>
+          <li><strong>iTerm2</strong>: AppleScript <code>get content</code></li>
+          <li><strong>Terminal.app</strong>: AppleScript <code>get contents</code></li>
         </ul>
         <p>
           Output is stripped of ANSI escape codes and capped at 50 lines (configurable).
@@ -92,7 +92,7 @@ why did that fail?`}
           context state.
         </p>
         <p>
-          Recent commands use an explicit ring buffer, not shell history — this prevents
+          Recent commands use an explicit ring buffer, not shell history, this prevents
           agent queries themselves from leaking into the context.
         </p>
       </section>

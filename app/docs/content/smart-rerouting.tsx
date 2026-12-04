@@ -12,7 +12,7 @@ export default function SmartRerouting() {
       <h1>Smart Rerouting</h1>
       <p className="doc-lead">
         When a valid shell command receives natural-language-style arguments and fails, Lacy
-        silently catches it and rerouts to the agent. No user-facing hint — just a second chance.
+        silently catches it and rerouts to the agent. No user-facing hint, just a second chance.
       </p>
 
       <section>
@@ -22,8 +22,8 @@ export default function SmartRerouting() {
           (1–127). Both criteria must match for a reroute:
         </p>
         <ol className="doc-list doc-list-ol">
-          <li><strong>Error pattern</strong> — output contains a known shell error string from <code>LACY_SHELL_ERROR_PATTERNS</code></li>
-          <li><strong>NL signal</strong> — the second word is in <code>LACY_NL_MARKERS</code> (like <code>the</code>, <code>a</code>, <code>my</code>, <code>this</code>), OR 5+ words with a parse/syntax error</li>
+          <li><strong>Error pattern</strong>: output contains a known shell error string from <code>LACY_SHELL_ERROR_PATTERNS</code></li>
+          <li><strong>NL signal</strong>: the second word is in <code>LACY_NL_MARKERS</code> (like <code>the</code>, <code>a</code>, <code>my</code>, <code>this</code>), OR 5+ words with a parse/syntax error</li>
         </ol>
         <p>Minimum 2 words required. Only active in Auto mode.</p>
       </section>
@@ -62,14 +62,14 @@ export default function SmartRerouting() {
             <span className="dl-input">kill -9 my-process</span>
             <span className="dl-tag shell">shell only</span>
           </div>
-          <div className="dl-out">Only 2 bare words — below threshold</div>
+          <div className="dl-out">Only 2 bare words, below threshold</div>
           <div className="dl">
             <span className="dl-bar g" />
             <span className="dl-prompt">$</span>
             <span className="dl-input">echo the quick brown fox</span>
             <span className="dl-tag shell">shell only</span>
           </div>
-          <div className="dl-out">Succeeds — no reroute needed</div>
+          <div className="dl-out">Succeeds, no reroute needed</div>
         </div>
       </section>
 
@@ -89,7 +89,7 @@ lacy_shell_detect_natural_language "$input" "$output" "$exit_code"
       <DocsCallout type="note">
         <p>
           Rerouting only triggers on exit codes 1–127. Exit codes ≥ 128 (signals like SIGKILL)
-          are not rerouted — they indicate something more serious.
+          are not rerouted, they indicate something more serious.
         </p>
       </DocsCallout>
     </article>

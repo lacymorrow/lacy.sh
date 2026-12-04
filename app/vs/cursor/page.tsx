@@ -32,20 +32,20 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy Shell vs Cursor — Terminal Plugin vs AI Code Editor",
+  title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
   description:
     "Compare Lacy Shell and Cursor. Lacy adds AI to your terminal. Cursor adds AI to your editor. See when each approach makes sense.",
   alternates: { canonical: "/vs/cursor" },
   openGraph: {
-    title: "Lacy Shell vs Cursor — Terminal Plugin vs AI Code Editor",
+    title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
     description:
       "Compare Lacy Shell and Cursor. Terminal-native AI routing vs IDE-integrated AI coding.",
     url: "/vs/cursor",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs Cursor — Terminal Plugin vs AI Code Editor",
+    title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
     description:
       "Compare Lacy Shell and Cursor. Terminal-native AI routing vs IDE-integrated AI coding.",
     images: ["/og.jpg"],
@@ -225,8 +225,8 @@ export default function VsCursor() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
         </ul>

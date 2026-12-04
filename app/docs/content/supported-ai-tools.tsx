@@ -12,7 +12,7 @@ export default function SupportedAiTools() {
       <h1>Supported AI Tools</h1>
       <p className="doc-lead">
         Lacy works with any AI CLI that accepts a query argument. All tools handle their own
-        authentication — no API keys are needed from Lacy.
+        authentication, no API keys are needed from Lacy.
       </p>
 
       <section>
@@ -115,7 +115,7 @@ tool set gemini`}
       <section>
         <h2>Preheating</h2>
         <p>
-          lash and opencode support <strong>preheating</strong> — a background server that stays
+          lash and opencode support <strong>preheating</strong>: a background server that stays
           warm between queries, eliminating cold-start latency.
         </p>
         <DocsCodeBlock lang="yaml">

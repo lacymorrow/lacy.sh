@@ -3,11 +3,11 @@ import DocsShell from "./DocsShell";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s — Lacy Shell Docs",
-    default: "Documentation — Lacy Shell",
+    template: "%s | Lacy Shell Docs",
+    default: "Documentation | Lacy Shell",
   },
   description:
-    "Full documentation for Lacy Shell — installation, configuration, AI backends, auto mode, commands, and troubleshooting.",
+    "Full documentation for Lacy Shell, installation, configuration, AI backends, auto mode, commands, and troubleshooting.",
   alternates: { canonical: "/docs" },
 };
 

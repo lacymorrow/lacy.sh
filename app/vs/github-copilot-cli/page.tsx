@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and GitHub Copilot CLI?",
     answer:
-      "GitHub Copilot CLI adds explicit commands (`gh copilot suggest`, `gh copilot explain`) that you invoke when you want AI help. Lacy Shell is a plugin that passively watches what you type and automatically routes natural language to an AI agent — no invocation needed.",
+      "GitHub Copilot CLI adds explicit commands (`gh copilot suggest`, `gh copilot explain`) that you invoke when you want AI help. Lacy Shell is a plugin that passively watches what you type and automatically routes natural language to an AI agent, no invocation needed.",
   },
   {
     question: "Can I use Lacy Shell and GitHub Copilot CLI together?",
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed — no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
+      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed, no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
   },
   {
     question: "Does Lacy Shell require a GitHub account?",
@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "Which AI models does Lacy Shell support?",
     answer:
-      "Lacy Shell routes your input to whatever AI CLI tool you have installed — Claude Code, Gemini CLI, OpenCode, and others. You choose the backend; Lacy handles the routing.",
+      "Lacy Shell routes your input to whatever AI CLI tool you have installed: Claude Code, Gemini CLI, OpenCode, and others. You choose the backend; Lacy handles the routing.",
   },
 ];
 
@@ -41,11 +41,11 @@ export const metadata: Metadata = {
     description:
       "Compare Lacy Shell and GitHub Copilot CLI. Automatic routing vs explicit invocation.",
     url: "/vs/github-copilot-cli",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs GitHub Copilot CLI — Always-On vs On-Demand",
+    title: "Lacy Shell vs GitHub Copilot CLI: Always-On vs On-Demand",
     description:
       "Compare Lacy Shell and GitHub Copilot CLI. Automatic routing vs explicit invocation.",
     images: ["/og.jpg"],
@@ -83,7 +83,7 @@ export default function VsGitHubCopilotCli() {
           GitHub Copilot CLI adds two commands to your shell:{" "}
           <code>gh copilot suggest</code> and <code>gh copilot explain</code>.
           You invoke them when you want AI help. Lacy works the other way
-          around — it watches what you type and decides whether it should run in
+          around, it watches what you type and decides whether it should run in
           your shell or go to an AI agent. You never invoke anything explicitly.
         </p>
       </section>
@@ -100,7 +100,7 @@ export default function VsGitHubCopilotCli() {
           <tbody>
             <tr>
               <td>Invocation</td>
-              <td>Just type — automatic detection</td>
+              <td>Just type, automatic detection</td>
               <td>
                 <code>gh copilot suggest &quot;...&quot;</code>
               </td>
@@ -117,12 +117,12 @@ export default function VsGitHubCopilotCli() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes — green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
               <td>Smart reroute</td>
-              <td>Yes — failed NL commands auto-reroute to AI</td>
+              <td>Yes, failed NL commands auto-reroute to AI</td>
               <td>No</td>
             </tr>
             <tr>
@@ -157,7 +157,7 @@ export default function VsGitHubCopilotCli() {
         <p>
           Copilot CLI is a tool you reach for: &ldquo;I need a command, let me ask
           Copilot.&rdquo; It generates a shell command and asks you to confirm
-          before running it. That confirmation step is intentional — it&rsquo;s a
+          before running it. That confirmation step is intentional: it&rsquo;s a
           safety net.
         </p>
         <p>
@@ -199,7 +199,7 @@ export default function VsGitHubCopilotCli() {
       <section>
         <h2>Can you use both?</h2>
         <p>
-          Yes. Copilot CLI is a standalone command — it doesn&rsquo;t conflict with
+          Yes. Copilot CLI is a standalone command: it doesn&rsquo;t conflict with
           Lacy. You can use Lacy for automatic routing and still call{" "}
           <code>gh copilot suggest</code> when you specifically want a command
           suggestion with a confirmation step.
@@ -212,8 +212,8 @@ export default function VsGitHubCopilotCli() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
         </ul>
