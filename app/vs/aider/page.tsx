@@ -132,7 +132,7 @@ export default function VsAider() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes &mdash; green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
@@ -159,7 +159,7 @@ export default function VsAider() {
         <p>
           Aider is for focused coding sessions. You open it in a repo, tell it
           what to build or fix, and it makes the changes. It has deep awareness
-          of your codebase &mdash; repo map, file context, git history.
+          of your codebase, repo map, file context, git history.
         </p>
         <p>
           Lacy is for the rest of your terminal time. You&rsquo;re running
@@ -201,7 +201,7 @@ export default function VsAider() {
           Absolutely. Lacy recognizes <code>aider</code> as a valid command and
           lets it run in the shell. Use Lacy for day-to-day terminal work and
           quick questions. Open Aider when you need a focused coding session.
-          They complement each other well &mdash; one routes, the other edits.
+          They complement each other well: one routes, the other edits.
         </p>
       </section>
 
@@ -213,7 +213,7 @@ export default function VsAider() {
           as a separate session, not in your shell prompt.
         </p>
         <p>
-          Lacy doesn&rsquo;t compete with Aider &mdash; it fills the gap between
+          Lacy doesn&rsquo;t compete with Aider: it fills the gap between
           coding sessions. It makes your regular terminal AI-aware so you never
           have to decide whether to type a command or switch to a tool. If you
           use Aider for coding, Lacy gives your shell the same natural-language
