@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 
 const faqs = [
   {
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. Aider is also open source (Apache 2.0) but requires an API key for the AI provider you choose.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. " + FSL_GLOSS + " Aider is also open source (Apache 2.0) but requires an API key for the AI provider you choose.",
   },
   {
     question: "Does Lacy Shell edit my files?",
