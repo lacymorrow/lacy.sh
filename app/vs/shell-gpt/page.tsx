@@ -132,7 +132,7 @@ export default function VsShellGpt() {
             </tr>
             <tr>
               <td>Smart reroute</td>
-              <td>Yes &mdash; failed NL commands auto-reroute</td>
+              <td>Suggests <code>@ command</code> after a failed NL command (you accept it)</td>
               <td>No</td>
             </tr>
             <tr>

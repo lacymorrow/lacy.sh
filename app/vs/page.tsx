@@ -79,7 +79,7 @@ export default function VsIndex() {
           Most AI terminal tools require you to invoke them explicitly — a
           prefix, a hotkey, a separate command. Lacy runs inside your existing
           shell and detects intent as you type. Commands execute. Questions go
-          to your AI agent. The colored bar next to your prompt tells you which
+          to your AI agent. The mark in front of your prompt (green <code>$</code> or magenta <code>?</code>) tells you which
           will happen before you press enter.
         </p>
       </section>

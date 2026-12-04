@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "Is Warp's AI better than what Lacy routes to?",
     answer:
-      "It depends on your preference. Warp uses its own model. Lacy routes to whichever CLI agent you configure. If you already have claude or gemini installed and use them regularly, Lacy routes to them at full quality, with no additional subscription or account.",
+      "It depends on your preference. Warp offers models from OpenAI, Anthropic, Google and others, and you can bring your own key. Lacy routes to whichever CLI agent you configure. If you already have claude or gemini installed and use them regularly, Lacy routes to them at full quality, with no additional subscription or account.",
   },
   {
     question: "Is Lacy Shell free?",
@@ -125,7 +125,7 @@ export default function VsWarp() {
             <tr>
               <td>AI backend</td>
               <td>Your choice (Claude, Gemini, OpenCode, etc.)</td>
-              <td>Warp AI (proprietary)</td>
+              <td>Warp agents (OpenAI, Anthropic, Google models; bring your own key)</td>
             </tr>
             <tr>
               <td>Real-time indicator</td>
@@ -140,7 +140,7 @@ export default function VsWarp() {
             <tr>
               <td>Open source</td>
               <td>Yes (FSL-1.1-MIT)</td>
-              <td>Partially (warpd)</td>
+              <td>Yes (AGPL-3.0 client)</td>
             </tr>
             <tr>
               <td>Platform</td>
@@ -160,7 +160,7 @@ export default function VsWarp() {
           </tbody>
         </table>
         <p className="vs-asof">
-          Warp pricing, platforms, and features verified October 2026.
+          Warp pricing, platforms, and features verified December 2026.
         </p>
       </section>
 
@@ -238,7 +238,7 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
           team tooling is the priority, Warp has a clear advantage there.
         </p>
         <p>
-          <strong>Choosing your AI.</strong> Warp uses its own proprietary AI model.
+          <strong>Choosing your AI.</strong> Warp runs its own agent with models from OpenAI, Anthropic, Google and others, and supports your own API key.
           Lacy routes to whatever CLI agent you configure &mdash; Claude Code (<code>claude</code>), Gemini
           CLI (<code>gemini</code>), OpenCode (<code>opencode</code>), or anything else. If you already have a preferred AI and
           don&rsquo;t want to switch, Lacy lets you keep using it.
@@ -257,7 +257,7 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
         <p>
           What you leave behind: Warp&rsquo;s blocks interface and team features. What
           you gain: automatic AI routing to the agents you already have installed,
-          without a proprietary intermediary or account requirement.
+          without a Warp account or a separate agent layer.
         </p>
       </section>
 
