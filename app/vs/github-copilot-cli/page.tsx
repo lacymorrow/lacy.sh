@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes, free, no subscription. The source is public, and you can use, modify and self-host it. The one limit: you can't sell a competing product built on it. GitHub Copilot CLI requires a paid Copilot subscription.",
+      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed — no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
   },
   {
     question: "Does Lacy Shell require a GitHub account?",

@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes, free, no subscription. The source is public, and you can use, modify and self-host it. The one limit: you can't sell a competing product built on it. No account required. Amazon Q has a free tier but requires an AWS Builder ID or IAM account.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed with no account required. Amazon Q has a free tier but requires an AWS Builder ID or IAM account.",
   },
   {
     question: "Does Lacy Shell have AWS integration?",

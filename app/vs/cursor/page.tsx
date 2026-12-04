@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes, free, no subscription. The source is public, and you can use, modify and self-host it. The one limit: you can't sell a competing product built on it. Cursor has a free tier but requires a paid subscription ($20/mo Pro) for full AI usage.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. Cursor has a free tier but requires a paid subscription ($20/mo Pro) for full AI usage.",
   },
   {
     question: "Does Lacy Shell work inside Cursor's terminal?",

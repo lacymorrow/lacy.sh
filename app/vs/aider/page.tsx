@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes, free, no subscription. The source is public, and you can use, modify and self-host it. The one limit: you can't sell a competing product built on it. Aider is also open source (Apache 2.0) but requires an API key for the AI provider you choose.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. Aider is also open source (Apache 2.0) but requires an API key for the AI provider you choose.",
   },
   {
     question: "Does Lacy Shell edit my files?",
