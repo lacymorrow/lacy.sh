@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 
 const faqs = [
   {
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed with no account required. Amazon Q has a free tier but requires an AWS Builder ID or IAM account.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed with no account required. " + FSL_GLOSS + " Amazon Q has a free tier but requires an AWS Builder ID or IAM account.",
   },
   {
     question: "Does Lacy Shell have AWS integration?",

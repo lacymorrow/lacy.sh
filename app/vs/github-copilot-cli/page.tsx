@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 
 const faqs = [
   {
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed, no subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
+      "Yes. Lacy Shell is free, open source, and FSL-1.1-MIT licensed. " + FSL_GLOSS + " No subscription required. GitHub Copilot CLI requires a paid Copilot subscription.",
   },
   {
     question: "Does Lacy Shell require a GitHub account?",

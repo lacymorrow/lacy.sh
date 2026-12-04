@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 
 const faqs = [
   {
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. AI Shell requires an OpenAI API key or a local Ollama installation.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. " + FSL_GLOSS + " AI Shell requires an OpenAI API key or a local Ollama installation.",
   },
   {
     question: "Does Lacy Shell generate shell commands?",

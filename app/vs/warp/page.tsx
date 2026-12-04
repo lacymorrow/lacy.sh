@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 import { RelatedComparisons } from "../RelatedComparisons";
 
 const faqs = [
@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. There is no subscription, no account required, and no paid tier.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. " + FSL_GLOSS + " There is no subscription, no account required, and no paid tier.",
   },
   {
     question: "Does Lacy Shell require an account?",
