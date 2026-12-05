@@ -341,6 +341,12 @@ export default function Post() {
           these layers cover nearly every input correctly with no ML, no network
           calls, and no dependencies beyond Bash 4+ or zsh.
         </p>
+        <p>
+          Config keys and commands are listed in
+          the <a href="/docs/cli-reference">CLI reference</a>. If you are
+          choosing between Lacy and an IDE assistant, see
+          {" "}<a href="/vs/cursor">Lacy Shell vs Cursor</a>.
+        </p>
       </section>
     </article>
   );
