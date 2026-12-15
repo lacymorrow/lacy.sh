@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Lacy Shell — talk to your terminal with AI";
+export const alt = "Lacy Shell, talk to your terminal with AI";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -52,7 +52,7 @@ export default async function Image() {
 
         {/* Heading row with accent bar */}
         <div style={{ display: "flex", position: "relative" }}>
-          {/* Colored accent bar — aligned to the left of "Talk" */}
+          {/* Colored accent bar, aligned to the left of "Talk" */}
           <div
             style={{
               width: 4,

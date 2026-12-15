@@ -20,8 +20,8 @@ export default function CliReference() {
 
       <DocsCallout type="note">
         <p>
-          For the commands Lacy intercepts <em>inside</em> your shell &mdash; <code>mode</code>,{" "}
-          <code>tool</code>, <code>ask</code>, <code>/new</code>, <code>quit</code> &mdash; see the{" "}
+          For the commands Lacy intercepts <em>inside</em> your shell, <code>mode</code>,{" "}
+          <code>tool</code>, <code>ask</code>, <code>/new</code>, <code>quit</code>, see the{" "}
           <Link href="/docs/commands-reference">Commands Reference</Link>.
         </p>
       </DocsCallout>
@@ -159,7 +159,7 @@ lacy completions bash    # print the bash completion script`}
         </DocsCodeBlock>
         <p>To keep completions, write the script somewhere your shell loads it:</p>
         <DocsCodeBlock lang="bash">
-          {`# zsh — a directory you own, added to fpath before compinit
+          {`# zsh, a directory you own, added to fpath before compinit
 mkdir -p ~/.zsh/completions
 lacy completions zsh > ~/.zsh/completions/_lacy
 # then in ~/.zshrc, above compinit:
@@ -346,15 +346,15 @@ logging:
         <h2>Next</h2>
         <ul className="doc-list">
           <li>
-            <Link href="/docs/commands-reference">Commands Reference</Link> &mdash; the commands
+            <Link href="/docs/commands-reference">Commands Reference</Link>, the commands
             that work inside your shell, once Lacy is loaded.
           </li>
           <li>
-            <Link href="/docs/configuration">Configuration</Link> &mdash; every key in{" "}
+            <Link href="/docs/configuration">Configuration</Link>, every key in{" "}
             <code>config.yaml</code>.
           </li>
           <li>
-            <Link href="/docs/troubleshooting">Troubleshooting</Link> &mdash; when{" "}
+            <Link href="/docs/troubleshooting">Troubleshooting</Link>, when{" "}
             <code>lacy doctor</code> passes but something still feels wrong.
           </li>
         </ul>

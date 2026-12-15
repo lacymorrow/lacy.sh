@@ -39,26 +39,26 @@ export default function ShellDifferences() {
               <tr>
                 <td>Real-time indicator (colors as you type)</td>
                 <td>✓</td>
-                <td>—</td>
+                <td>-</td>
               </tr>
               <tr>
                 <td>First-word syntax highlighting</td>
                 <td>✓</td>
-                <td>—</td>
+                <td>-</td>
               </tr>
               <tr>
                 <td>Ghost text suggestions after reroute</td>
                 <td>✓</td>
-                <td>—</td>
+                <td>-</td>
               </tr>
               <tr>
                 <td>Right-prompt mode badge (RPS1)</td>
                 <td>✓</td>
-                <td>—</td>
+                <td>-</td>
               </tr>
               <tr>
                 <td>PS1 mode badge</td>
-                <td>—</td>
+                <td>-</td>
                 <td>✓</td>
               </tr>
               <tr>
@@ -95,7 +95,7 @@ export default function ShellDifferences() {
         <h2>Bash adapter notes</h2>
         <h3>Enter key</h3>
         <p>
-          Can&apos;t use <code>bind -x</code> directly on <code>\C-m</code> — it replaces accept-line
+          Can&apos;t use <code>bind -x</code> directly on <code>\C-m</code>, it replaces accept-line
           entirely. Instead, Lacy binds classification to a hidden key (<code>\C-x\C-l</code>)
           and makes <code>\C-m</code> a macro: <code>{`"\\C-x\\C-l\\C-j"`}</code> (classify, then accept-line).
         </p>
@@ -115,7 +115,7 @@ export default function ShellDifferences() {
 
         <h3>Ctrl+Space in Bash</h3>
         <p>
-          Uses macro <code>{`"\\C-a\\C-k _lacy_mode_toggle_\\C-j"`}</code> — types a hidden command
+          Uses macro <code>{`"\\C-a\\C-k _lacy_mode_toggle_\\C-j"`}</code>, types a hidden command
           and submits, so PROMPT_COMMAND can update PS1.
         </p>
       </section>

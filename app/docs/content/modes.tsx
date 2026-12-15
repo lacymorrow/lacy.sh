@@ -90,12 +90,12 @@ mode agent     # agent only`}
         <h3>ZSH</h3>
         <ul className="doc-list">
           <li><strong>Left indicator</strong>, a mark before your input. Green <code>$</code> = shell, magenta <code>?</code> = agent, gray <code>▌</code> = neutral.</li>
-          <li><strong>Right prompt (RPS1)</strong> — mode badge: <code>SHELL</code> (green) / <code>AGENT</code> (magenta) / <code>AUTO</code> (blue)</li>
-          <li><strong>First-word highlighting</strong> — the first word of your input is highlighted green (shell) or magenta (agent) as you type</li>
+          <li><strong>Right prompt (RPS1)</strong>: mode badge: <code>SHELL</code> (green) / <code>AGENT</code> (magenta) / <code>AUTO</code> (blue)</li>
+          <li><strong>First-word highlighting</strong>: the first word of your input is highlighted green (shell) or magenta (agent) as you type</li>
         </ul>
         <h3>Bash</h3>
         <ul className="doc-list">
-          <li><strong>PS1 badge</strong> — <code>SHELL</code> / <code>AGENT</code> / <code>AUTO</code> with matching colors. Updates on each prompt cycle.</li>
+          <li><strong>PS1 badge</strong>: <code>SHELL</code> / <code>AGENT</code> / <code>AUTO</code> with matching colors. Updates on each prompt cycle.</li>
         </ul>
         <DocsCallout type="note">
           <p>

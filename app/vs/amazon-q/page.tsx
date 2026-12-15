@@ -12,7 +12,7 @@ const faqs = [
   {
     question: "Can I use Lacy Shell and Amazon Q Developer CLI together?",
     answer:
-      "Yes. Amazon Q's autocomplete works at the tab-completion level while Lacy handles enter-to-execute routing. Both can be active simultaneously — Q for tab suggestions, Lacy for natural language detection.",
+      "Yes. Amazon Q's autocomplete works at the tab-completion level while Lacy handles enter-to-execute routing. Both can be active simultaneously, Q for tab suggestions, Lacy for natural language detection.",
   },
   {
     question: "Is Lacy Shell free?",
@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "Does Lacy Shell have AWS integration?",
     answer:
-      "No. Lacy Shell is AWS-agnostic. It routes your shell input to whichever AI CLI agent you have installed. If your agent knows about AWS, it can answer AWS questions — but Lacy itself has no AWS dependency.",
+      "No. Lacy Shell is AWS-agnostic. It routes your shell input to whichever AI CLI agent you have installed. If your agent knows about AWS, it can answer AWS questions, but Lacy itself has no AWS dependency.",
   },
   {
     question: "How large is Lacy Shell?",
@@ -32,7 +32,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy vs Amazon Q CLI — Plugin vs Cloud Platform",
+  title: "Lacy vs Amazon Q CLI: Plugin vs Cloud Platform",
   description:
     "Compare Lacy Shell and Amazon Q Developer CLI. Lacy is a lightweight shell plugin. Amazon Q is an AWS-integrated assistant. See the differences.",
   alternates: { canonical: "/vs/amazon-q" },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description:
       "Compare Lacy Shell and Amazon Q Developer. Lightweight plugin vs AWS-integrated assistant.",
     url: "/vs/amazon-q",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -99,7 +99,7 @@ export default function VsAmazonQ() {
             </tr>
             <tr>
               <td>AI routing</td>
-              <td>Automatic — detects NL vs commands</td>
+              <td>Automatic, detects NL vs commands</td>
               <td>Explicit (<code>q chat</code>)</td>
             </tr>
             <tr>
@@ -119,7 +119,7 @@ export default function VsAmazonQ() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes — green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
@@ -200,8 +200,8 @@ export default function VsAmazonQ() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
         </ul>

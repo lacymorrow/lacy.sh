@@ -16,19 +16,19 @@ export default function QuickStart() {
       </p>
 
       <section>
-        <h2>Step 1 — Reload your shell</h2>
+        <h2>Step 1: Reload your shell</h2>
         <DocsCodeBlock lang="bash">
           {`source ~/.zshrc   # ZSH
 # or open a new terminal`}
         </DocsCodeBlock>
         <p>
           You'll see the lacy indicator appear to the left of your prompt. It changes color
-          as you type — green for shell, magenta for agent.
+          as you type, green for shell, magenta for agent.
         </p>
       </section>
 
       <section>
-        <h2>Step 2 — Type a command</h2>
+        <h2>Step 2: Type a command</h2>
         <p>Shell commands work exactly as before:</p>
         <div className="dl-demo">
           <div className="dl">
@@ -47,7 +47,7 @@ export default function QuickStart() {
       </section>
 
       <section>
-        <h2>Step 3 — Ask a question</h2>
+        <h2>Step 3: Ask a question</h2>
         <p>Natural language routes to AI automatically:</p>
         <div className="dl-demo">
           <div className="dl">
@@ -72,7 +72,7 @@ export default function QuickStart() {
       </section>
 
       <section>
-        <h2>Step 4 — Switch modes</h2>
+        <h2>Step 4: Switch modes</h2>
         <p>
           Press <kbd className="doc-kbd">Ctrl+Space</kbd> to cycle through modes: Auto → Shell → Agent → Auto.
         </p>
@@ -88,7 +88,7 @@ mode auto    # back to auto routing`}
       </section>
 
       <section>
-        <h2>Step 5 — Check your AI tool</h2>
+        <h2>Step 5: Check your AI tool</h2>
         <DocsCodeBlock lang="bash">
           {`tool   # shows active tool and available tools`}
         </DocsCodeBlock>

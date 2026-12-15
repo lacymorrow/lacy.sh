@@ -945,7 +945,7 @@ footer {
     margin-bottom: 4px;
 }
 .vs-article li::before {
-    content: "—";
+    content: "-";
     position: absolute;
     left: 0;
     color: var(--fg-4);
@@ -1605,7 +1605,7 @@ footer {
 }
 
 .doc-list li::before {
-    content: "—";
+    content: "-";
     position: absolute;
     left: 0;
     color: var(--fg-4);

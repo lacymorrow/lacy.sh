@@ -23,14 +23,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: mod.meta.description,
     alternates: { canonical: `/docs/${slug}` },
     openGraph: {
-      title: `${mod.meta.title} — Lacy Shell Docs`,
+      title: `${mod.meta.title} | Lacy Shell Docs`,
       description: mod.meta.description,
       url: `/docs/${slug}`,
-      images: [{ url: `/api/og?section=docs&title=${encodeURIComponent(mod.meta.title)}`, width: 1200, height: 630, alt: `${mod.meta.title} — Lacy Shell Docs` }],
+      images: [{ url: `/api/og?section=docs&title=${encodeURIComponent(mod.meta.title)}`, width: 1200, height: 630, alt: `${mod.meta.title} | Lacy Shell Docs` }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${mod.meta.title} — Lacy Shell Docs`,
+      title: `${mod.meta.title} | Lacy Shell Docs`,
       description: mod.meta.description,
       images: [`/api/og?section=docs&title=${encodeURIComponent(mod.meta.title)}`],
     },

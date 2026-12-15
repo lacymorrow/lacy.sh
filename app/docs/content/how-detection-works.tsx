@@ -137,8 +137,8 @@ lacy_shell_classify_input "$input"
 # Returns: "shell" | "agent" | "neutral"`}
         </DocsCodeBlock>
         <p>
-          All consumers — the real-time indicator, execute routing, and first-word syntax
-          highlighting — call this single function. Never create parallel detection logic.
+          All consumers, the real-time indicator, execute routing, and first-word syntax
+          highlighting, call this single function. Never create parallel detection logic.
         </p>
       </section>
     </article>

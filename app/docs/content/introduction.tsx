@@ -11,7 +11,7 @@ export default function Introduction() {
     <article className="doc-article reveal">
       <h1>Introduction</h1>
       <p className="doc-lead">
-        Lacy Shell is a ZSH and Bash 4+ plugin that adds AI to your terminal — without replacing it.
+        Lacy Shell is a ZSH and Bash 4+ plugin that adds AI to your terminal, without replacing it.
         Type commands normally. Ask questions naturally. Everything runs in your existing shell.
       </p>
 
@@ -19,7 +19,7 @@ export default function Introduction() {
         <h2>What it does</h2>
         <p>
           When you press Enter, Lacy detects whether you typed a shell command or natural language.
-          Shell commands execute as usual. Natural language routes to your preferred AI CLI tool —
+          Shell commands execute as usual. Natural language routes to your preferred AI CLI tool:
           Claude, Gemini, lash, opencode, codex, or anything you configure.
         </p>
         <p>
@@ -77,9 +77,9 @@ export default function Introduction() {
           A real-time indicator to the left of your prompt changes color as you type:
         </p>
         <ul className="doc-list">
-          <li><span style={{ color: "var(--green)" }}>Green</span> — will execute in shell</li>
-          <li><span style={{ color: "var(--magenta)" }}>Magenta</span> — will go to AI agent</li>
-          <li><span style={{ color: "var(--fg-3)" }}>Gray</span> — neutral / no input yet</li>
+          <li><span style={{ color: "var(--green)" }}>Green</span>: will execute in shell</li>
+          <li><span style={{ color: "var(--magenta)" }}>Magenta</span>: will go to AI agent</li>
+          <li><span style={{ color: "var(--fg-3)" }}>Gray</span>: neutral / no input yet</li>
         </ul>
         <p>
           ZSH users also get first-word syntax highlighting and a right-prompt mode badge.
@@ -89,8 +89,8 @@ export default function Introduction() {
       <section>
         <h2>Supported shells</h2>
         <ul className="doc-list">
-          <li><strong>ZSH</strong> — full feature set: real-time indicator, first-word highlighting, ghost text suggestions, right-prompt mode badge</li>
-          <li><strong>Bash 4+</strong> — core routing, mode badge in PS1, Ctrl+Space toggle. macOS ships Bash 3.2 — upgrade via Homebrew.</li>
+          <li><strong>ZSH</strong>: full feature set: real-time indicator, first-word highlighting, ghost text suggestions, right-prompt mode badge</li>
+          <li><strong>Bash 4+</strong>: core routing, mode badge in PS1, Ctrl+Space toggle. macOS ships Bash 3.2, upgrade via Homebrew.</li>
         </ul>
         <DocsCallout type="note">
           <p>macOS ships with Bash 3.2 (GPL2). Install Bash 4+ via Homebrew: <code>brew install bash</code></p>
@@ -102,7 +102,7 @@ export default function Introduction() {
         <p>
           Lacy works with any AI CLI that accepts a query argument. Supported out of the box:
           lash (recommended), claude, opencode, gemini, codex, hermes, and custom commands.
-          All tools handle their own authentication — no API keys needed from Lacy.
+          All tools handle their own authentication: no API keys needed from Lacy.
         </p>
         <p>
           See <a href="/docs/supported-ai-tools">Supported AI Tools</a> for the full list and configuration.

@@ -11,7 +11,7 @@ export default function Troubleshooting() {
     <article className="doc-article reveal">
       <h1>Troubleshooting</h1>
       <p className="doc-lead">
-        Start with <code>lacy doctor</code> — it diagnoses the most common issues automatically.
+        Start with <code>lacy doctor</code>, it diagnoses the most common issues automatically.
       </p>
 
       <section>
@@ -56,7 +56,7 @@ source ~/.zshrc`}
           {`echo $SHELL   # should be /bin/zsh or similar`}
         </DocsCodeBlock>
         <p>
-          In Bash, there is no real-time indicator — only a PS1 badge that updates after each command.
+          In Bash, there is no real-time indicator, only a PS1 badge that updates after each command.
         </p>
 
         <h3>Commands routing to wrong destination</h3>

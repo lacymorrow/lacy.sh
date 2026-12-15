@@ -3,13 +3,13 @@
 import { useEffect, useRef, useCallback } from "react";
 
 /*
- * HeroBeam — animated horizontal light beam effect.
+ * HeroBeam, animated horizontal light beam effect.
  *
  * Thick, smooth, glowing bands of light converging from edges to a bright
  * central core. Volumetric look with bloom/glow rather than individual
  * thin filaments.
  *
- * Pure 2D canvas — no dependencies.
+ * Pure 2D canvas: no dependencies.
  */
 
 // ─── Tuning constants ───────────────────────────────────────────────
@@ -151,7 +151,7 @@ export default function HeroBeam() {
 
     if (lastFrameRef.current === 0) lastFrameRef.current = timestamp;
 
-    // Throttle to ~30fps — animation is ambient, doesn't need 60
+    // Throttle to ~30fps, animation is ambient, doesn't need 60
     const elapsed = timestamp - lastFrameRef.current;
     if (elapsed < 32) {
       animRef.current = requestAnimationFrame(draw);
@@ -174,7 +174,7 @@ export default function HeroBeam() {
     // Global breathing
     const breathe = 1 + Math.sin(t * BREATHE_SPEED) * BREATHE_AMOUNT;
 
-    // Large soft background glow — elliptical
+    // Large soft background glow, elliptical
     for (let g = GLOW_LAYERS; g >= 1; g--) {
       const rx = (GLOW_RX_BASE + g * GLOW_RX_PER_LAYER) * breathe * dpr;
       const ry = (GLOW_RY_BASE + g * GLOW_RY_PER_LAYER) * breathe * dpr;
@@ -319,7 +319,7 @@ export default function HeroBeam() {
       ctx.stroke();
     }
 
-    // Bright central core glow — larger and more intense
+    // Bright central core glow, larger and more intense
     const coreBreath = 1 + Math.sin(t * 0.35) * CORE_BREATHE_AMOUNT;
     const coreR = CORE_RADIUS * coreBreath * dpr;
     const coreGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, coreR);
@@ -340,7 +340,7 @@ export default function HeroBeam() {
     ctx.fillStyle = core2Grad;
     ctx.fillRect(cx - core2R, cy - core2R, core2R * 2, core2R * 2);
 
-    // Horizontal flare — wider and softer
+    // Horizontal flare, wider and softer
     const flareAlpha = FLARE_ALPHA_BASE + Math.sin(t * 0.4) * 0.02;
     const flareGrad = ctx.createLinearGradient(0, cy, w, cy);
     flareGrad.addColorStop(0, "rgba(167, 139, 250, 0)");

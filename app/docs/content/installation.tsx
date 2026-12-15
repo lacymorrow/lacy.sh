@@ -18,7 +18,7 @@ export default function Installation() {
       <section>
         <h2>Prerequisites</h2>
         <ul className="doc-list">
-          <li><strong>ZSH</strong> or <strong>Bash 4+</strong> — macOS default is Bash 3.2; upgrade with <code>brew install bash</code></li>
+          <li><strong>ZSH</strong> or <strong>Bash 4+</strong>: macOS default is Bash 3.2; upgrade with <code>brew install bash</code></li>
           <li>An AI CLI tool installed and working: lash, claude, opencode, gemini, codex, hermes, or a custom command. Lacy will prompt to install <a href="https://lash.lacy.sh" target="_blank" rel="noopener noreferrer">lash</a> if none is detected.</li>
           <li>Internet access for the curl/npx methods</li>
         </ul>
@@ -76,7 +76,7 @@ echo 'source ~/.lacy/lacy.plugin.bash' >> ~/.bashrc`}
         <DocsCodeBlock lang="bash">
           {`lacy doctor`}
         </DocsCodeBlock>
-        <p>Diagnoses common issues — missing AI tool, misconfigured shell, etc.</p>
+        <p>Diagnoses common issues, missing AI tool, misconfigured shell, etc.</p>
       </section>
 
       <section>

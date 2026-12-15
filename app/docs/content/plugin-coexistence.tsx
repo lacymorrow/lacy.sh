@@ -17,7 +17,7 @@ export default function PluginCoexistence() {
       </p>
 
       <section>
-        <h2>region_highlight — tagged entries</h2>
+        <h2>region_highlight: tagged entries</h2>
         <p>
           Multiple plugins write to the <code>region_highlight</code> array for syntax coloring.
           Lacy adds first-word coloring (green/magenta) and ghost text styling.
@@ -28,7 +28,7 @@ export default function PluginCoexistence() {
         </p>
         <DocsCallout type="warning">
           <p>
-            Never use <code>region_highlight=()</code> — that clears all plugins' highlights.
+            Never use <code>region_highlight=()</code>, that clears all plugins' highlights.
             Always filter: <code>{"region_highlight=(\"${(@)region_highlight:#*memo=lacy*}\")"}</code>
           </p>
         </DocsCallout>
@@ -39,7 +39,7 @@ region_highlight+=("0 5 bold,fg=green memo=lacy")`}
       </section>
 
       <section>
-        <h2>POSTDISPLAY — ghost text conflicts</h2>
+        <h2>POSTDISPLAY: ghost text conflicts</h2>
         <p>
           Both Lacy (reroute ghost text) and <code>zsh-autosuggestions</code> (history suggestions)
           write to <code>POSTDISPLAY</code>.
@@ -52,14 +52,14 @@ region_highlight+=("0 5 bold,fg=green memo=lacy")`}
       </section>
 
       <section>
-        <h2>Right arrow and Tab — no dot prefix</h2>
+        <h2>Right arrow and Tab: no dot prefix</h2>
         <p>
           Lacy's <code>_lacy_forward_char_or_accept</code> and <code>_lacy_expand_or_accept</code>
           widgets check for Lacy ghost text first. On fallback, they call <code>zle forward-char</code>
           (not <code>zle .forward-char</code>).
         </p>
         <p>
-          The dot prefix bypasses widget wrapping — without it, autosuggestions' wrapper fires
+          The dot prefix bypasses widget wrapping, without it, autosuggestions' wrapper fires
           and right arrow / tab accept suggestions normally.
         </p>
         <DocsCallout type="note">

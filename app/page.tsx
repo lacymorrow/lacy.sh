@@ -383,7 +383,7 @@ export default function Home() {
 
           <hr className="rule" />
 
-          {/* tools — moved up */}
+          {/* tools, moved up */}
           <section className="tools scroll-reveal" id="tools">
             <div className="tools-label">works with your tools</div>
             <p className="tools-desc">
@@ -482,7 +482,7 @@ export default function Home() {
           </section>
         </div>
 
-        {/* bottom — full-bleed beam behind */}
+        {/* bottom, full-bleed beam behind */}
         <div className="bottom-beam-wrap">
           <HeroBeam />
           <section className="cta-section wrap scroll-reveal">

@@ -32,20 +32,20 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy Shell vs Cursor — Terminal Plugin vs AI Code Editor",
+  title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
   description:
     "Compare Lacy Shell and Cursor. Lacy adds AI to your terminal. Cursor adds AI to your editor. See when each approach makes sense.",
   alternates: { canonical: "/vs/cursor" },
   openGraph: {
-    title: "Lacy Shell vs Cursor — Terminal Plugin vs AI Code Editor",
+    title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
     description:
       "Compare Lacy Shell and Cursor. Terminal-native AI routing vs IDE-integrated AI coding.",
     url: "/vs/cursor",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs Cursor — Terminal Plugin vs AI Code Editor",
+    title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
     description:
       "Compare Lacy Shell and Cursor. Terminal-native AI routing vs IDE-integrated AI coding.",
     images: ["/og.jpg"],
@@ -75,7 +75,7 @@ export default function VsCursor() {
         <h2>The core difference</h2>
         <p>
           Cursor is a full code editor (VS Code fork) with AI built into every
-          surface &mdash; autocomplete, chat, inline edits, multi-file changes.
+          surface, autocomplete, chat, inline edits, multi-file changes.
           Lacy is a shell plugin that detects natural language and routes it to an
           AI agent. Cursor lives in your editor. Lacy lives in your terminal.
         </p>
@@ -123,12 +123,12 @@ export default function VsCursor() {
             </tr>
             <tr>
               <td>Terminal integration</td>
-              <td>Native &mdash; it is your terminal</td>
+              <td>Native, it is your terminal</td>
               <td>Built-in terminal panel</td>
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes &mdash; green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No (terminal is standard)</td>
             </tr>
             <tr>
@@ -157,12 +157,12 @@ export default function VsCursor() {
         <h2>Different layers of the stack</h2>
         <p>
           Cursor is an editor-first experience. It shines when you&rsquo;re
-          writing code &mdash; autocomplete, multi-file context, inline diffs,
+          writing code, autocomplete, multi-file context, inline diffs,
           and chat that understands your project.
         </p>
         <p>
           Lacy is a terminal-first experience. It shines when you&rsquo;re in
-          your shell &mdash; running builds, checking logs, managing servers, and
+          your shell, running builds, checking logs, managing servers, and
           asking quick questions without leaving the command line.
         </p>
         <p>
@@ -190,7 +190,7 @@ export default function VsCursor() {
           <li>You want AI deeply embedded in your code editing workflow</li>
           <li>You want autocomplete, inline edits, and multi-file AI changes</li>
           <li>You prefer a GUI editor with project-wide AI context</li>
-          <li>You want everything bundled &mdash; no CLI tools to configure</li>
+          <li>You want everything bundled, no CLI tools to configure</li>
         </ul>
       </section>
 
@@ -212,7 +212,7 @@ export default function VsCursor() {
         </p>
         <p>
           Lacy doesn&rsquo;t try to be an editor. It makes your shell
-          AI-aware &mdash; the place where you run commands, manage
+          AI-aware, the place where you run commands, manage
           infrastructure, and interact with your system. If Cursor is AI for your
           code, Lacy is AI for your terminal. Most developers spend time in both
           places.
@@ -225,8 +225,8 @@ export default function VsCursor() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
         </ul>

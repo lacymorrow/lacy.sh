@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and Aider?",
     answer:
-      "Aider is an AI pair programming tool — you run it in a repo, have a conversation, and it edits your files directly with git commits. Lacy Shell is a ZSH/Bash plugin that routes shell input to either a command or an AI agent. Aider edits code; Lacy routes input.",
+      "Aider is an AI pair programming tool, you run it in a repo, have a conversation, and it edits your files directly with git commits. Lacy Shell is a ZSH/Bash plugin that routes shell input to either a command or an AI agent. Aider edits code; Lacy routes input.",
   },
   {
     question: "Can I use Lacy Shell and Aider together?",
@@ -32,20 +32,20 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy Shell vs Aider — Shell Plugin vs AI Coding Assistant",
+  title: "Lacy Shell vs Aider: Shell Plugin vs AI Coding Assistant",
   description:
     "Compare Lacy Shell and Aider. Lacy adds AI routing to your shell prompt. Aider edits files through conversation. Different tools, different jobs.",
   alternates: { canonical: "/vs/aider" },
   openGraph: {
-    title: "Lacy Shell vs Aider — Shell Plugin vs AI Coding Assistant",
+    title: "Lacy Shell vs Aider: Shell Plugin vs AI Coding Assistant",
     description:
       "Compare Lacy Shell and Aider. Shell-level AI routing vs conversational code editing.",
     url: "/vs/aider",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell — talk to your terminal with AI" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lacy Shell, talk to your terminal with AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs Aider — Shell Plugin vs AI Coding Assistant",
+    title: "Lacy Shell vs Aider: Shell Plugin vs AI Coding Assistant",
     description:
       "Compare Lacy Shell and Aider. Shell-level AI routing vs conversational code editing.",
     images: ["/og.jpg"],
@@ -132,7 +132,7 @@ export default function VsAider() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes &mdash; green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
@@ -159,7 +159,7 @@ export default function VsAider() {
         <p>
           Aider is for focused coding sessions. You open it in a repo, tell it
           what to build or fix, and it makes the changes. It has deep awareness
-          of your codebase &mdash; repo map, file context, git history.
+          of your codebase, repo map, file context, git history.
         </p>
         <p>
           Lacy is for the rest of your terminal time. You&rsquo;re running
@@ -201,7 +201,7 @@ export default function VsAider() {
           Absolutely. Lacy recognizes <code>aider</code> as a valid command and
           lets it run in the shell. Use Lacy for day-to-day terminal work and
           quick questions. Open Aider when you need a focused coding session.
-          They complement each other well &mdash; one routes, the other edits.
+          They complement each other well: one routes, the other edits.
         </p>
       </section>
 
@@ -213,7 +213,7 @@ export default function VsAider() {
           as a separate session, not in your shell prompt.
         </p>
         <p>
-          Lacy doesn&rsquo;t compete with Aider &mdash; it fills the gap between
+          Lacy doesn&rsquo;t compete with Aider: it fills the gap between
           coding sessions. It makes your regular terminal AI-aware so you never
           have to decide whether to type a command or switch to a tool. If you
           use Aider for coding, Lacy gives your shell the same natural-language
@@ -227,8 +227,8 @@ export default function VsAider() {
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
         </ul>

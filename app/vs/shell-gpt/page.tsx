@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and ShellGPT?",
     answer:
-      "ShellGPT (sgpt) requires you to type `sgpt` before every query — it is an explicit command you invoke. Lacy Shell is a ZSH/Bash plugin that automatically detects whether your input is a shell command or natural language and routes it accordingly. No prefix or invocation needed.",
+      "ShellGPT (sgpt) requires you to type `sgpt` before every query: it is an explicit command you invoke. Lacy Shell is a ZSH/Bash plugin that automatically detects whether your input is a shell command or natural language and routes it accordingly. No prefix or invocation needed.",
   },
   {
     question: "Can I use Lacy Shell and ShellGPT together?",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and ShellGPT (sgpt). Lacy auto-detects natural language. ShellGPT requires an explicit sgpt command. See the differences.",
   alternates: { canonical: "/vs/shell-gpt" },
   openGraph: {
-    title: "Lacy Shell vs ShellGPT — Transparent Routing vs Explicit Commands",
+    title: "Lacy Shell vs ShellGPT: Transparent Routing vs Explicit Commands",
     description:
       "Compare Lacy Shell and ShellGPT. Automatic NL detection vs explicit command prefix.",
     url: "/vs/shell-gpt",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs ShellGPT — Transparent Routing vs Explicit Commands",
+    title: "Lacy Shell vs ShellGPT: Transparent Routing vs Explicit Commands",
     description:
       "Compare Lacy Shell and ShellGPT. Automatic NL detection vs explicit command prefix.",
     images: ["/api/og?section=vs&title=ShellGPT&subtitle=Transparent+routing+vs+explicit+commands"],
@@ -91,7 +91,7 @@ export default function VsShellGpt() {
         <p>
           ShellGPT (sgpt) requires you to type <code>sgpt</code> before every
           query. Lacy detects whether your input is a command or natural language
-          and routes automatically &mdash; no prefix needed.
+          and routes automatically, no prefix needed.
         </p>
       </section>
 
@@ -107,7 +107,7 @@ export default function VsShellGpt() {
           <tbody>
             <tr>
               <td>Invocation</td>
-              <td>Just type &mdash; automatic detection</td>
+              <td>Just type, automatic detection</td>
               <td><code>sgpt &quot;query&quot;</code></td>
             </tr>
             <tr>
@@ -122,12 +122,12 @@ export default function VsShellGpt() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes &mdash; green/magenta as you type</td>
+              <td>Yes, green/magenta as you type</td>
               <td>No</td>
             </tr>
             <tr>
               <td>Shell integration</td>
-              <td>Deep &mdash; plugin hooks into shell execution</td>
+              <td>Deep, plugin hooks into shell execution</td>
               <td>Standalone command</td>
             </tr>
             <tr>
@@ -162,12 +162,12 @@ export default function VsShellGpt() {
         <p>
           With ShellGPT, you decide in advance that you need AI and type{" "}
           <code>sgpt</code>. With Lacy, you just type what you mean. If it&rsquo;s a
-          command, it runs. If it&rsquo;s a question, it goes to AI. The routing is
+          command: it runs. If it&rsquo;s a question, it goes to AI. The routing is
           invisible.
         </p>
         <p>
           This matters most when you&rsquo;re in flow. You don&rsquo;t want to stop and think
-          &ldquo;is this a command or a question?&rdquo; &mdash; you just want to type and have
+          &ldquo;is this a command or a question?&rdquo;, you just want to type and have
           the right thing happen.
         </p>
       </section>
@@ -190,12 +190,11 @@ $ what does EACCES mean in Node.js`}</pre>
         <pre className="blog-pre">{`# ShellGPT: generate a command with the --shell flag
 $ sgpt --shell "archive all .log files older than 7 days"
 
-# Lacy: type naturally — Lacy detects and routes
+# Lacy: type naturally, Lacy detects and routes
 $ archive all .log files older than 7 days`}</pre>
         <p>
           With ShellGPT, every AI interaction requires a deliberate{" "}
-          <code>sgpt</code> invocation. With Lacy, the routing happens automatically
-          &mdash; you never consciously switch modes.
+          <code>sgpt</code> invocation. With Lacy, the routing happens automatically, you never consciously switch modes.
         </p>
       </section>
 
@@ -217,8 +216,8 @@ $ archive all .log files older than 7 days`}</pre>
           <strong>Quick one-liners.</strong> You need a command to count unique IP
           addresses in an access log. With ShellGPT you run{" "}
           <code>sgpt --shell &quot;count unique IPs in access.log&quot;</code>. With Lacy
-          you type it naturally and your connected agent &mdash; Claude Code, Gemini CLI,
-          or whatever you have installed &mdash; generates the one-liner.
+          you type it naturally and your connected agent (Claude Code, Gemini CLI,
+          or whatever you have installed) generates the one-liner.
         </p>
         <p>
           <strong>Mixed command sessions.</strong> You run <code>docker ps</code>,
@@ -242,7 +241,7 @@ $ archive all .log files older than 7 days`}</pre>
         </p>
         <p>
           Installation is a single curl command plus one line added to your shell
-          config &mdash; around 30 seconds total. ShellGPT and Lacy coexist without
+          config, around 30 seconds total. ShellGPT and Lacy coexist without
           conflict: <code>sgpt</code> continues to work normally, and Lacy recognizes
           it as a valid shell command rather than intercepting it.
         </p>
@@ -275,15 +274,15 @@ $ archive all .log files older than 7 days`}</pre>
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
           <li>
             <Link href="/blog/the-post-execution-reroute-pattern">
               The post-execution reroute pattern
-            </Link>{" "}
-            — what happens when a natural-language query accidentally runs as a
+            </Link>{": "}
+            what happens when a natural-language query accidentally runs as a
             shell command and fails.
           </li>
         </ul>
@@ -294,7 +293,7 @@ $ archive all .log files older than 7 days`}</pre>
         <p>
           ShellGPT is a capable tool that does exactly what it says: a command you run
           when you want to query AI from the terminal. The explicit{" "}
-          <code>sgpt</code> prefix is also its main constraint &mdash; you make a
+          <code>sgpt</code> prefix is also its main constraint: you make a
           conscious decision every time you want AI involved.
         </p>
         <p>

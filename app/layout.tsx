@@ -19,8 +19,8 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://lacy.sh"),
   title: {
-    default: "Lacy Shell — AI Shell & Natural Language Terminal for ZSH/Bash",
-    template: "%s — Lacy Shell",
+    default: "Lacy Shell, AI Shell & Natural Language Terminal for ZSH/Bash",
+    template: "%s | Lacy Shell",
   },
   description:
     "AI plugin for ZSH and Bash. Type commands or natural language. Commands run in your shell, questions route to Claude, Gemini, or any AI automatically.",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Lacy Morrow", url: "https://lacymorrow.com" }],
   openGraph: {
-    title: "Lacy Shell — AI Shell & Natural Language Terminal",
+    title: "Lacy Shell: AI Shell & Natural Language Terminal",
     description:
       "Type commands or natural language in your terminal. Commands run in your shell, questions route to Claude, Gemini, or any AI CLI automatically.",
     type: "website",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell — AI Shell & Natural Language Terminal",
+    title: "Lacy Shell: AI Shell & Natural Language Terminal",
     description:
       "Type commands or natural language in your terminal. Commands run in your shell, questions route to Claude, Gemini, or any AI CLI automatically.",
   },

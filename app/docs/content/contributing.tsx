@@ -11,7 +11,7 @@ export default function Contributing() {
     <article className="doc-article reveal">
       <h1>Contributing</h1>
       <p className="doc-lead">
-        Contributions are welcome. Lacy is a bash/zsh plugin — no build step required for core changes.
+        Contributions are welcome. Lacy is a bash/zsh plugin: no build step required for core changes.
       </p>
 
       <section>
@@ -32,7 +32,7 @@ node packages/lacy/index.mjs`}
         <DocsCallout type="note">
           <p>
             Changes to files in the repo do not automatically update <code>~/.lacy/</code>.
-            The install dir and repo are separate copies — test by sourcing from the repo directly.
+            The install dir and repo are separate copies, test by sourcing from the repo directly.
           </p>
         </DocsCallout>
       </section>
@@ -40,11 +40,11 @@ node packages/lacy/index.mjs`}
       <section>
         <h2>Design principles</h2>
         <ul className="doc-list">
-          <li><strong>Single source of truth</strong> — all input classification goes through <code>lacy_shell_classify_input()</code> in <code>lib/core/detection.sh</code>. Never create parallel detection logic.</li>
-          <li><strong>No Node in the shell path</strong> — core plugin is pure bash. Node is only for the installer UI.</li>
-          <li><strong>Zero config to start</strong> — defaults work out of the box. Progressive disclosure for advanced settings.</li>
-          <li><strong>Shell commands still work</strong> — lacy never breaks your shell. Emergency bypass (<code>!</code> prefix) is always available.</li>
-          <li><strong>Plugin coexistence</strong> — always tag <code>region_highlight</code> entries with <code>memo=lacy</code>. Never clear the array directly.</li>
+          <li><strong>Single source of truth</strong>: all input classification goes through <code>lacy_shell_classify_input()</code> in <code>lib/core/detection.sh</code>. Never create parallel detection logic.</li>
+          <li><strong>No Node in the shell path</strong>: core plugin is pure bash. Node is only for the installer UI.</li>
+          <li><strong>Zero config to start</strong>: defaults work out of the box. Progressive disclosure for advanced settings.</li>
+          <li><strong>Shell commands still work</strong>: lacy never breaks your shell. Emergency bypass (<code>!</code> prefix) is always available.</li>
+          <li><strong>Plugin coexistence</strong>: always tag <code>region_highlight</code> entries with <code>memo=lacy</code>. Never clear the array directly.</li>
         </ul>
       </section>
 

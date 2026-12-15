@@ -11,7 +11,7 @@ export default function Configuration() {
     <article className="doc-article reveal">
       <h1>Configuration</h1>
       <p className="doc-lead">
-        Lacy is configured via <code>~/.lacy/config.yaml</code>. All settings are optional —
+        Lacy is configured via <code>~/.lacy/config.yaml</code>. All settings are optional,
         defaults work out of the box.
       </p>
 

@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is the difference between Lacy Shell and Warp?",
     answer:
-      "Lacy Shell is a ZSH/Bash plugin that adds AI routing to your existing terminal — it detects natural language and sends it to an AI agent automatically. Warp is a full terminal replacement app. You install Lacy into your current terminal; Warp requires switching to a new terminal emulator.",
+      "Lacy Shell is a ZSH/Bash plugin that adds AI routing to your existing terminal: it detects natural language and sends it to an AI agent automatically. Warp is a full terminal replacement app. You install Lacy into your current terminal; Warp requires switching to a new terminal emulator.",
   },
   {
     question: "Does Lacy work inside Warp?",
@@ -17,12 +17,12 @@ const faqs = [
   {
     question: "Does Lacy have Warp's blocks feature?",
     answer:
-      "No. Lacy is a pure input router — it detects whether your input is natural language or a shell command and routes accordingly. It does not change how terminal output is displayed or add a blocks-style interface. If you want Warp's visual command grouping, Warp is the right tool for that.",
+      "No. Lacy is a pure input router: it detects whether your input is natural language or a shell command and routes accordingly. It does not change how terminal output is displayed or add a blocks-style interface. If you want Warp's visual command grouping, Warp is the right tool for that.",
   },
   {
     question: "What terminal should I pair with Lacy?",
     answer:
-      "Any terminal running ZSH or Bash works. iTerm2, Ghostty, Alacritty, Kitty, and Terminal.app are all common choices on macOS. The emulator does not matter — Lacy operates at the shell level, not the terminal level.",
+      "Any terminal running ZSH or Bash works. iTerm2, Ghostty, Alacritty, Kitty, and Terminal.app are all common choices on macOS. The emulator does not matter: Lacy operates at the shell level, not the terminal level.",
   },
   {
     question: "Is Warp's AI better than what Lacy routes to?",
@@ -42,12 +42,12 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Lacy Shell vs Warp — Plugin vs Terminal Replacement",
+  title: "Lacy Shell vs Warp: Plugin vs Terminal Replacement",
   description:
     "Compare Lacy Shell and Warp Terminal. Lacy is a ZSH/Bash plugin that adds AI routing to the terminal you already use. Warp replaces your terminal.",
   alternates: { canonical: "/vs/warp" },
   openGraph: {
-    title: "Lacy Shell vs Warp — Plugin vs Terminal Replacement",
+    title: "Lacy Shell vs Warp: Plugin vs Terminal Replacement",
     description:
       "Compare Lacy Shell and Warp Terminal. Plugin approach vs full terminal replacement.",
     url: "/vs/warp",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lacy Shell vs Warp — Plugin vs Terminal Replacement",
+    title: "Lacy Shell vs Warp: Plugin vs Terminal Replacement",
     description:
       "Compare Lacy Shell and Warp Terminal. Plugin approach vs full terminal replacement.",
     images: ["/api/og?section=vs&title=Warp&subtitle=Plugin+vs+terminal+replacement"],
@@ -90,8 +90,8 @@ export default function VsWarp() {
       <section>
         <h2>The core difference</h2>
         <p>
-          Warp is a full terminal replacement &mdash; a new app you switch to. Lacy is
-          a shell plugin &mdash; it adds AI routing to whatever terminal you already
+          Warp is a full terminal replacement: a new app you switch to. Lacy is
+          a shell plugin: it adds AI routing to whatever terminal you already
           use (iTerm2, Alacritty, Kitty, the default Terminal.app, or yes, even
           Warp).
         </p>
@@ -114,7 +114,7 @@ export default function VsWarp() {
             </tr>
             <tr>
               <td>AI routing</td>
-              <td>Automatic &mdash; detects NL vs commands</td>
+              <td>Automatic, detects NL vs commands</td>
               <td>Requires # prefix or Ctrl+Shift+Space</td>
             </tr>
             <tr>
@@ -129,7 +129,7 @@ export default function VsWarp() {
             </tr>
             <tr>
               <td>Real-time indicator</td>
-              <td>Yes &mdash; color changes as you type</td>
+              <td>Yes, color changes as you type</td>
               <td>No</td>
             </tr>
             <tr>
@@ -177,7 +177,7 @@ export default function VsWarp() {
           Lacy starts from a different premise: your terminal is fine. What&rsquo;s
           missing is AI at the input level. So instead of replacing the terminal,
           Lacy hooks into your shell&rsquo;s execute function and intercepts input
-          before it runs &mdash; detecting whether you typed a shell command or
+          before it runs, detecting whether you typed a shell command or
           natural language.
         </p>
         <p>
@@ -204,7 +204,7 @@ $ # find all processes using port 3000
 
 # Lacy: type naturally at any terminal
 $ find all processes using port 3000`}</pre>
-        <pre className="blog-pre">{`# Warp: mixed session — command then question
+        <pre className="blog-pre">{`# Warp: mixed session, command then question
 $ docker ps                                    ← runs normally
 $ # why is my container exiting immediately    ← requires # prefix
 
@@ -221,7 +221,7 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
         <h2>Real-world scenarios</h2>
         <p>
           <strong>Remote SSH sessions.</strong> Warp&rsquo;s blocks and AI features run
-          locally in the Warp app &mdash; they don&rsquo;t extend into SSH sessions on
+          locally in the Warp app, they don&rsquo;t extend into SSH sessions on
           remote servers. Lacy operates at the shell level, so if you install it on
           a remote machine, you get the same automatic detection in that session too.
         </p>
@@ -232,14 +232,14 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
           AI routing without touching any of your terminal configuration.
         </p>
         <p>
-          <strong>Team environments.</strong> Warp has team features &mdash; shared
+          <strong>Team environments.</strong> Warp has team features, shared
           runbooks, collaboration notebooks, and team workflows. These are useful for
           certain orgs. Lacy is a personal shell plugin with none of that. If shared
           team tooling is the priority, Warp has a clear advantage there.
         </p>
         <p>
           <strong>Choosing your AI.</strong> Warp runs its own agent with models from OpenAI, Anthropic, Google and others, and supports your own API key.
-          Lacy routes to whatever CLI agent you configure &mdash; Claude Code (<code>claude</code>), Gemini
+          Lacy routes to whatever CLI agent you configure: Claude Code (<code>claude</code>), Gemini
           CLI (<code>gemini</code>), OpenCode (<code>opencode</code>), or anything else. If you already have a preferred AI and
           don&rsquo;t want to switch, Lacy lets you keep using it.
         </p>
@@ -252,7 +252,7 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
           the transition is straightforward. Install your preferred terminal (iTerm2
           and Ghostty are popular choices on macOS), add Lacy to your shell config,
           and configure it to use your preferred AI CLI. Your shell history and ZSH
-          configuration carry over unchanged &mdash; Lacy doesn&rsquo;t touch those.
+          configuration carry over unchanged, Lacy doesn&rsquo;t touch those.
         </p>
         <p>
           What you leave behind: Warp&rsquo;s blocks interface and team features. What
@@ -285,7 +285,7 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
       <section>
         <h2>Can you use both?</h2>
         <p>
-          Yes. Lacy is a shell plugin &mdash; it works inside any terminal, including
+          Yes. Lacy is a shell plugin: it works inside any terminal, including
           Warp. If you use Warp but prefer automatic NL detection over the{" "}
           <code>#</code> prefix, add Lacy to your ZSH config and get both Warp&rsquo;s
           interface and Lacy&rsquo;s transparent routing.
@@ -298,15 +298,15 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
           <li>
             <Link href="/blog/why-i-didnt-use-ai-to-classify-ai-input">
               Why I didn&rsquo;t use AI to classify AI input
-            </Link>{" "}
-            — how Lacy decides whether your input is a shell command or natural
+            </Link>{": "}
+            how Lacy decides whether your input is a shell command or natural
             language, without ML.
           </li>
           <li>
             <Link href="/blog/the-post-execution-reroute-pattern">
               The post-execution reroute pattern
-            </Link>{" "}
-            — what happens when a natural-language query accidentally runs as a
+            </Link>{": "}
+            what happens when a natural-language query accidentally runs as a
             shell command and fails.
           </li>
         </ul>
@@ -319,12 +319,12 @@ $ why is my container exiting immediately      ← auto-routed`}</pre>
         <p>
           Warp is a genuinely strong terminal. Its blocks interface, modern input
           editing, and team features represent real innovation in how terminals can
-          work. The tradeoff is commitment &mdash; you switch apps, create an account,
+          work. The tradeoff is commitment: you switch apps, create an account,
           and accept Warp&rsquo;s AI model instead of your own.
         </p>
         <p>
           Lacy takes no position on which terminal is best. It makes whatever
-          terminal you use AI-aware &mdash; with automatic routing, real-time visual
+          terminal you use AI-aware, with automatic routing, real-time visual
           feedback, and connection to the AI agents you already prefer. If you like
           your current setup and want AI in it without switching apps, Lacy is the
           path of least resistance.
