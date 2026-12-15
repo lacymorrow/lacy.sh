@@ -2,7 +2,7 @@ import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 
 const faqs = [
   {
@@ -18,7 +18,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. Cursor has a free tier but requires a paid subscription ($20/mo Pro) for full AI usage.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed. " + FSL_GLOSS + " Cursor has a free tier but requires a paid subscription ($20/mo Pro) for full AI usage.",
   },
   {
     question: "Does Lacy Shell work inside Cursor's terminal?",

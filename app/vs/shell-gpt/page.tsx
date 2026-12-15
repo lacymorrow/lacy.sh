@@ -1,7 +1,7 @@
 import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Faq } from "../faq";
+import { Faq, FSL_GLOSS } from "../faq";
 import { RelatedComparisons } from "../RelatedComparisons";
 
 const faqs = [
@@ -18,7 +18,7 @@ const faqs = [
   {
     question: "Is Lacy Shell free?",
     answer:
-      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed with no account or API key required. ShellGPT requires an OpenAI API key.",
+      "Yes. Lacy Shell is free and FSL-1.1-MIT licensed with no account or API key required. " + FSL_GLOSS + " ShellGPT requires an OpenAI API key.",
   },
   {
     question: "Does Lacy Shell require an API key?",

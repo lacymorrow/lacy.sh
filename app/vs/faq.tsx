@@ -1,5 +1,12 @@
 import { Fragment } from "react";
 
+/**
+ * Plain-English gloss of FSL-1.1-MIT. Three facts only (LAC-9788): what you can
+ * do, what you cannot, when it becomes MIT. Do not extend without Lacy's say.
+ */
+export const FSL_GLOSS =
+  "You can use it, modify it and self-host it. You can't use it to ship a competing commercial product. It converts to MIT after 2 years.";
+
 export interface FaqItem {
   question: string;
   answer: string;
