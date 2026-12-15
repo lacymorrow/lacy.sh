@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "../faq";
@@ -66,6 +67,11 @@ export default function VsWarp() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/warp"
+        source="app/vs/warp/page.tsx"
+        headline="Lacy Shell vs Warp: Plugin vs Terminal Replacement"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>Warp</em>

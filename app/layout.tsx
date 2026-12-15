@@ -88,9 +88,12 @@ const jsonLd = {
     "Talk to your shell. Commands run in your shell, questions route to AI automatically. ZSH and Bash plugin.",
   url: "https://lacy.sh",
   publisher: {
-    "@type": "Person",
-    name: "Lacy Morrow",
-    url: "https://lacymorrow.com",
+    "@type": "Organization",
+    name: "Lacy Shell",
+    url: "https://lacy.sh",
+    logo: "https://lacy.sh/apple-touch-icon.png",
+    sameAs: ["https://github.com/lacymorrow/lacy"],
+    founder: { "@type": "Person", name: "Lacy Morrow", url: "https://lacymorrow.com" },
   },
 };
 

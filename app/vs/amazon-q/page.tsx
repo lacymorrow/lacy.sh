@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
@@ -56,6 +57,11 @@ export default function VsAmazonQ() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/amazon-q"
+        source="app/vs/amazon-q/page.tsx"
+        headline="Lacy vs Amazon Q CLI: Plugin vs Cloud Platform"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>Amazon Q Developer</em>

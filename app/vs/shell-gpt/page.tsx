@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "../faq";
@@ -71,6 +72,11 @@ export default function VsShellGpt() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/shell-gpt"
+        source="app/vs/shell-gpt/page.tsx"
+        headline="Lacy Shell vs ShellGPT (sgpt)"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>ShellGPT</em>

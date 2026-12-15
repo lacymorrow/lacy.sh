@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
@@ -56,6 +57,11 @@ export default function VsGitHubCopilotCli() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/github-copilot-cli"
+        source="app/vs/github-copilot-cli/page.tsx"
+        headline="Lacy Shell vs GitHub Copilot CLI"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>GitHub Copilot CLI</em>
