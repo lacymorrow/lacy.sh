@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
@@ -56,6 +57,11 @@ export default function VsAiShell() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/ai-shell"
+        source="app/vs/ai-shell/page.tsx"
+        headline="Lacy vs AI Shell: Auto-Route vs Command Generator"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>AI Shell</em>

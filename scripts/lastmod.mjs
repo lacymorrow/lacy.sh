@@ -47,10 +47,22 @@ function lastCommitDate(path) {
   return statSync(path).mtime.toISOString().slice(0, 10);
 }
 
+// First commit that added the file: the page's publish date.
+function firstCommitDate(path) {
+  const out = execFileSync("git", ["log", "--follow", "--diff-filter=A", "--format=%as", "--", path], {
+    cwd: root,
+    encoding: "utf8",
+  }).trim();
+  return out ? out.split("\n").at(-1) : lastCommitDate(path);
+}
+
+const published = {};
 const dates = {};
 for (const path of pageSources(appDir).sort()) {
   dates[relative(root, path)] = lastCommitDate(path);
+  published[relative(root, path)] = firstCommitDate(path);
 }
+writeFileSync(join(appDir, "published.json"), `${JSON.stringify(published, null, 2)}\n`);
 
 const target = join(appDir, "lastmod.json");
 writeFileSync(target, `${JSON.stringify(dates, null, 2)}\n`);

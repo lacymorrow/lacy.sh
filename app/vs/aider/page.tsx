@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
@@ -56,6 +57,11 @@ export default function VsAider() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/aider"
+        source="app/vs/aider/page.tsx"
+        headline="Lacy Shell vs Aider: Shell Plugin vs AI Coding Assistant"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>Aider</em>

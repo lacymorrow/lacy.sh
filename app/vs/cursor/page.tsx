@@ -1,3 +1,4 @@
+import { ArticleSchema } from "../../ArticleSchema";
 import type { Metadata } from "next";
 import { RelatedComparisons } from "../RelatedComparisons";
 import Link from "next/link";
@@ -56,6 +57,11 @@ export default function VsCursor() {
   return (
     <>
     <article className="vs-article">
+      <ArticleSchema
+        path="/vs/cursor"
+        source="app/vs/cursor/page.tsx"
+        headline="Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor"
+      />
       <p className="vs-label">comparison</p>
       <h1>
         Lacy Shell vs <em>Cursor</em>
