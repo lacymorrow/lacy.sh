@@ -18,7 +18,7 @@ curl -fsSL https://lacy.sh/install | bash
 - Magenta indicator = AI query
 - Commands execute in your shell
 - Natural language goes to your AI agent
-- Smart rerouting: if a command contains natural language and fails, it auto-sends to AI
+- Smart rerouting: if a command contains natural language and fails, Lacy suggests `@ <command>` as ghost text and you accept it. Nothing is sent automatically
 
 ## Modes
 - Auto: smart routing (default)
