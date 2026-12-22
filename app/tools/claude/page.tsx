@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "How Lacy Shell integrates with Claude Code. Type questions directly in your terminal and they route to Claude automatically. No prefix needed.",
   alternates: { canonical: "/tools/claude" },
   openGraph: {
+    type: "website",
     title: "Using Claude Code with Lacy Shell",
     description:
       "Type questions in your terminal and they route to Claude Code automatically.",

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "How Lacy Shell integrates with OpenCode. Type questions directly in your terminal and they route to OpenCode automatically. No prefix needed.",
   alternates: { canonical: "/tools/opencode" },
   openGraph: {
+    type: "website",
     title: "Using OpenCode with Lacy Shell",
     description:
       "Type questions in your terminal and they route to OpenCode automatically.",

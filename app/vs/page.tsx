@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "See how Lacy Shell compares to other AI terminal tools. Lacy is a ZSH/Bash plugin that adds automatic AI routing to the shell you already use.",
   alternates: { canonical: "/vs" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs Alternatives",
     description:
       "How Lacy Shell compares to Warp, ShellGPT, GitHub Copilot CLI, Aider, Cursor, AI Shell, and Amazon Q.",

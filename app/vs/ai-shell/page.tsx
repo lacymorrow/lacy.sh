@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and AI Shell. Lacy auto-detects natural language inline. AI Shell generates shell commands from a separate prompt.",
   alternates: { canonical: "/vs/ai-shell" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs AI Shell",
     description:
       "Compare Lacy Shell and AI Shell. Inline auto-routing vs separate AI prompt.",

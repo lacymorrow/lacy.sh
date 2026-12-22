@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and GitHub Copilot CLI. Lacy auto-routes natural language to AI. Copilot CLI requires explicit invocation.",
   alternates: { canonical: "/vs/github-copilot-cli" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs GitHub Copilot CLI",
     description:
       "Compare Lacy Shell and GitHub Copilot CLI. Automatic routing vs explicit invocation.",

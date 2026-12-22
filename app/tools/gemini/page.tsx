@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "How Lacy Shell integrates with Gemini CLI. Type questions directly in your terminal and they route to Gemini automatically. No prefix needed.",
   alternates: { canonical: "/tools/gemini" },
   openGraph: {
+    type: "website",
     title: "Using Gemini CLI with Lacy Shell",
     description:
       "Type questions in your terminal and they route to Gemini CLI automatically.",

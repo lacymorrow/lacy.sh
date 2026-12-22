@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and Cursor. Lacy adds AI to your terminal. Cursor adds AI to your editor. See when each approach makes sense.",
   alternates: { canonical: "/vs/cursor" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs Cursor: Terminal Plugin vs AI Code Editor",
     description:
       "Compare Lacy Shell and Cursor. Terminal-native AI routing vs IDE-integrated AI coding.",

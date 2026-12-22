@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "Type 'make sure the tests pass' and the shell runs make, which fails. Lacy notices, and offers the line to the agent as a suggestion you accept with Tab. It never sends it for you.",
   alternates: { canonical: "/blog/the-post-execution-reroute-pattern" },
   openGraph: {
+    type: "article",
     title: "The post-execution reroute pattern | Lacy Shell Blog",
     description:
       "How Lacy Shell catches failed commands that were really natural language, and why it offers them to the agent instead of sending them automatically.",

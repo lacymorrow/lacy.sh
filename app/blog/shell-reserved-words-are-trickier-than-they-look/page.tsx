@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "/blog/shell-reserved-words-are-trickier-than-they-look",
   },
   openGraph: {
+    type: "article",
     title:
       "Shell reserved words are trickier than they look | Lacy Shell Blog",
     description:

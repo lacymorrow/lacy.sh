@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "Lacy Shell routes natural language to AI and commands to your shell. Everyone assumes it uses ML to classify input. It uses string matching. Here's why.",
   alternates: { canonical: "/blog/why-i-didnt-use-ai-to-classify-ai-input" },
   openGraph: {
+    type: "article",
     title: "Why I didn't use AI to classify AI input | Lacy Shell Blog",
     description:
       "Everyone assumes a shell that routes to AI must use AI for detection. Lacy uses pure string matching. Here's why the obvious approach is the wrong one.",

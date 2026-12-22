@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and Aider. Lacy adds AI routing to your shell prompt. Aider edits files through conversation. Different tools, different jobs.",
   alternates: { canonical: "/vs/aider" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs Aider: Shell Plugin vs AI Coding Assistant",
     description:
       "Compare Lacy Shell and Aider. Shell-level AI routing vs conversational code editing.",
