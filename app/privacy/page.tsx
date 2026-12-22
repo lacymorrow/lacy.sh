@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "Privacy policy for Lacy Shell. Classification runs locally. A few anonymous install events, opt out with DO_NOT_TRACK=1. Your commands and queries are never collected.",
   alternates: { canonical: "/privacy" },
   openGraph: {
+    type: "website",
     title: "Privacy Policy | Lacy Shell",
     description:
       "Classification runs locally. A few anonymous install events, opt out with DO_NOT_TRACK=1. Your commands and queries are never collected.",

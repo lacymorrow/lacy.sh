@@ -53,6 +53,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and ShellGPT (sgpt). Lacy auto-detects natural language. ShellGPT requires an explicit sgpt command. See the differences.",
   alternates: { canonical: "/vs/shell-gpt" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs ShellGPT: Transparent Routing vs Explicit Commands",
     description:
       "Compare Lacy Shell and ShellGPT. Automatic NL detection vs explicit command prefix.",

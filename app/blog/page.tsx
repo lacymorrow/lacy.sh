@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "Technical posts about building Lacy Shell: natural language detection in the terminal, shell plugin development, and AI-powered developer tools.",
   alternates: { canonical: "/blog" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell Blog: AI Terminals & Shell Plugins",
     description:
       "Technical posts about building Lacy Shell: natural language detection, shell plugin development, and AI terminal integration.",

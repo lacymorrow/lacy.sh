@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: mod.meta.description,
     alternates: { canonical: `/docs/${slug}` },
     openGraph: {
+      type: "website",
       title: `${mod.meta.title} | Lacy Shell Docs`,
       description: mod.meta.description,
       url: `/docs/${slug}`,

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "Lacy Shell works with every major AI CLI. Integration guides for Claude Code, Gemini CLI, OpenCode, Codex CLI, lash, and custom tools, with setup steps.",
   alternates: { canonical: "/tools" },
   openGraph: {
+    type: "website",
     title: "AI Shell Integrations: Claude, Gemini, OpenCode, and more",
     description:
       "Integration guides for Claude Code, Gemini CLI, OpenCode, Codex CLI, lash, and custom AI CLIs. Lacy routes natural language to any of them.",

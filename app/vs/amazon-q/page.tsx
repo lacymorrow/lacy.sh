@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     "Compare Lacy Shell and Amazon Q Developer CLI. Lacy is a lightweight shell plugin. Amazon Q is an AWS-integrated assistant. See the differences.",
   alternates: { canonical: "/vs/amazon-q" },
   openGraph: {
+    type: "website",
     title: "Lacy Shell vs Amazon Q Developer CLI",
     description:
       "Compare Lacy Shell and Amazon Q Developer. Lightweight plugin vs AWS-integrated assistant.",
